@@ -1,28 +1,28 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "minCode": 0,
   "date": "2026-12-20",
-  "size": 403074,
-  "sha256": "6a191b4018d6bc9be2e2d32646c7fb3750f5a64a2e67d411efab11e54c304e1b",
+  "size": 427791,
+  "sha256": "2e2c8b9ff250ac5ddac0ef73d547c78aca4d35163bd683873edd8df90e29b271",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "নোট ও ফোল্ডার লক: আঙুলের ছাপ, Lock PIN, বা নিজের পাসওয়ার্ড/PIN",
-      "সেটিংসে ডিফল্ট লক বাছাই, প্রতিটি লকে হিন্ট আর Forgot",
-      "সাইড মেনু ও ⋮ মেনুতে Locked notes",
-      "অ্যাপের ভেতরেই আপডেট নামে, ব্রাউজার লাগে না",
-      "লিংক চাপলে সরাসরি ব্রাউজারে খোলে",
-      "হালকা, ঝলমলে নতুন + বাটন"
+      "নতুন হাতের লেখা: পেন ট্রে, ফাউন্টেন পেন, opacity, সরানো যায় এমন ভাসমান পেন",
+      "পেজে ছবি ও টেক্সট বক্স, তার উপর লেখা যায়",
+      "লিংক লিস্টে খোঁজা, নামের নিচে নাম, Move",
+      "অ্যাপ বন্ধ না করা পর্যন্ত লক খোলা থাকে (সেটিংসে বদলানো যায়)",
+      "নোট/ফোল্ডার শেয়ার: ছবি, টেক্সট, Notiva ফাইল, পাসওয়ার্ড দেওয়া ফাইল",
+      "শেষ ১০টা পরিবর্তন Undo করা যায়"
     ],
     "en": [
-      "Note and folder locks: fingerprint, Lock PIN, or a password/PIN of their own",
-      "Pick a default lock in Settings; every lock has a hint and Forgot",
-      "Locked notes in the side menu and the ⋮ menu",
-      "Updates download inside the app, no browser",
-      "Links open straight in your browser",
-      "A lighter + button with a soft shine"
+      "New handwriting: pen tray, fountain pen, opacity, a floating pen you can drag",
+      "Pictures and text boxes on pages, write over them",
+      "Link lists: find, names under names, Move",
+      "Locks stay open until you close the app (change it in Settings)",
+      "Share notes and folders: picture, text, Notiva file, password-locked file",
+      "Undo your last 10 changes"
     ]
   }
 }
