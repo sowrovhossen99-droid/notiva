@@ -1,28 +1,32 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "minCode": 0,
-  "date": "2026-12-20",
-  "size": 427791,
-  "sha256": "2e2c8b9ff250ac5ddac0ef73d547c78aca4d35163bd683873edd8df90e29b271",
+  "date": "2026-12-21",
+  "size": 431887,
+  "sha256": "6f027fb35005b85d81910aec85c39e6796dd3ec15aa9c177d3c703f8256daa85",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "নতুন হাতের লেখা: পেন ট্রে, ফাউন্টেন পেন, opacity, সরানো যায় এমন ভাসমান পেন",
-      "পেজে ছবি ও টেক্সট বক্স, তার উপর লেখা যায়",
-      "লিংক লিস্টে খোঁজা, নামের নিচে নাম, Move",
-      "অ্যাপ বন্ধ না করা পর্যন্ত লক খোলা থাকে (সেটিংসে বদলানো যায়)",
-      "নোট/ফোল্ডার শেয়ার: ছবি, টেক্সট, Notiva ফাইল, পাসওয়ার্ড দেওয়া ফাইল",
-      "শেষ ১০টা পরিবর্তন Undo করা যায়"
+      "লিংক লিস্টের সেকশনেও লিংক দেওয়া যায়, সেকশনের নাম বোল্ড/ইটালিক/রং করা যায়",
+      "প্রতিটি লিংকের সাথে গোপন নোট: শুধু ছোট আইকন দেখায়, চাপলে ভাসমান কার্ডে নোট, কপি করা যায়",
+      "লিস্টের উপরে লেখার বাটন: লিস্ট নিচে সরে যায়",
+      "ফোনের স্ক্রিন অফ হলে অ্যাপ লক ও সব নোট/ফোল্ডার লক আবার লেগে যায় (অ্যাপ বদলালে না)",
+      "লিংক পেস্ট এখন পুরো পেজে: কী যোগ হচ্ছে আর কী বাদ যাচ্ছে আগে দেখা যায়",
+      "হাতের লেখায় Text: এক ট্যাপেই টেক্সট উইন্ডো খোলে",
+      "আপডেট: Update চাপলে ডাউনলোড শেষে সরাসরি Android ইনস্টলার আসে, ফাইল ম্যানেজার বা ব্রাউজার লাগে না",
+      "অ্যানিমেশন আরও মসৃণ, ছোট গ্লিচ ঠিক করা হয়েছে"
     ],
     "en": [
-      "New handwriting: pen tray, fountain pen, opacity, a floating pen you can drag",
-      "Pictures and text boxes on pages, write over them",
-      "Link lists: find, names under names, Move",
-      "Locks stay open until you close the app (change it in Settings)",
-      "Share notes and folders: picture, text, Notiva file, password-locked file",
-      "Undo your last 10 changes"
+      "Link list sections can have a link, and section names can be bold, italic, sized or colored",
+      "A private note on each link: only a small icon shows; tap it for a floating card you can copy from",
+      "Write above a list: a button on the list makes a line above it and the list moves down",
+      "When the screen turns off, the app lock and all note and folder locks come back (not when you switch apps)",
+      "Pasting links now opens a full page that shows what will be added and what is left out",
+      "Handwriting Text: one tap opens the text window",
+      "Updates: tap Update and Android's installer opens by itself after the download, with no file manager or browser",
+      "Smoother animations, small glitches fixed"
     ]
   }
 }
