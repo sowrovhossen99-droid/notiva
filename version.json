@@ -1,0 +1,28 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "minCode": 0,
+  "date": "2026-12-20",
+  "size": 403074,
+  "sha256": "de4df3b44044e13ad4350feadc030a39b455fce3802f53585d6c74ee68c038c1",
+  "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
+  "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
+  "notes": {
+    "bn": [
+      "নোট ও ফোল্ডার লক: আঙুলের ছাপ, Lock PIN, বা নিজের পাসওয়ার্ড/PIN",
+      "সেটিংসে ডিফল্ট লক বাছাই, প্রতিটি লকে হিন্ট আর Forgot",
+      "সাইড মেনু ও ⋮ মেনুতে Locked notes",
+      "অ্যাপের ভেতরেই আপডেট নামে, ব্রাউজার লাগে না",
+      "লিংক চাপলে সরাসরি ব্রাউজারে খোলে",
+      "হালকা, ঝলমলে নতুন + বাটন"
+    ],
+    "en": [
+      "Note and folder locks: fingerprint, Lock PIN, or a password/PIN of their own",
+      "Pick a default lock in Settings; every lock has a hint and Forgot",
+      "Locked notes in the side menu and the ⋮ menu",
+      "Updates download inside the app, no browser",
+      "Links open straight in your browser",
+      "A lighter + button with a soft shine"
+    ]
+  }
+}
