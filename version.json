@@ -1,24 +1,24 @@
 {
-  "versionCode": 20,
-  "versionName": "3.1",
+  "versionCode": 21,
+  "versionName": "3.2",
   "minCode": 0,
-  "date": "2026-12-21",
-  "size": 12489343,
-  "sha256": "7888487c37fb527b9b5ce18f90a7f8c366e0e55a462faa008bb6517bf1c06011",
+  "date": "2026-12-22",
+  "size": 12509823,
+  "sha256": "e67d5549024d41e2d0b60f29bb0a727039c44c44c26226b0312608712273f8cd",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "লিক-প্রুফ পার্মানেন্ট ইনবিল্ট Tor ব্রাউজার: স্লো ফ্রি পাবলিক প্রক্সি সেকশন সরিয়ে ডেডিকেটেড 'Tor & Privacy Hub' বানানো হয়েছে",
-      "Tor Exit IP ও Country ফিক্স (১০০% ভেরিফাইড): Tor HTTPTunnelPort (:18118) + SOCKS5 (:19050) + Tor ControlPort (:19051) — এখন ব্রাউজার, IP চেকার, ডাউনলোড ও ফ্যাভিকন সবকিছু Tor দিয়ে যায় (০ DNS লিক), Tor Hub ও ফ্লোটিং পিলে আসল Tor দেশের পতাকা ও ভেরিফাইড Tor IP দেখাবে",
-      "১-ট্যাপ 'New Country / IP' (SIGNAL NEWNYM): Tor বন্ধ না করেই সাথে সাথে নতুন দেশ ও নতুন Tor IP নিন; সাথে 'Verify on Tor Project' (check.torproject.org) বাটন",
-      "Tor Stealth প্রোটেকশন: Tor চালু থাকলে ওয়েবসাইট আপনার আসল IP, দেশ, DNS, ফোনের মডেল, টাইমজোন (UTC ফোর্সড), ভাষা (en-US ফোর্সড), লোকেশন বা WebRTC IP কিছুই দেখতে পারবে না"
+      "ইনবিল্ট Native Pro Video Player: ব্রাউজারে যেকোনো ওয়েবসাইটে প্লেযোগ্য ভিডিও (MP4/WebM/HLS .m3u8) ডিটেক্ট হলেই নিচে ফ্লোটিং '🎬 Pro Player' বাটন (এবং Tools মেনু) আসবে — ১ ট্যাপেই স্মুথ নেটিভ প্লেয়ারে ভিডিও খুলবে",
+      "YouTube-স্টাইল 16:9 লাইভ ফ্রেম প্রিভিউ স্ক্রাবিং: টাইমলাইনে আঙুল রেখে টানলে মেইন ভিডিও না থামিয়েই আঙুলের ঠিক উপরে সাদা-বর্ডার 16:9 ফ্লোটিং বক্সে ওই এক্সাক্ট সময়ের আসল ভিডিও ফ্রেম + টাইমস্ট্যাম্প দেখাবে (আঙুল ছাড়লেই জাম্প হবে)",
+      "প্রো প্লেয়ার কন্ট্রোলস: লাইভ Buffered % প্রগ্রেস ও ব্যাজ, HLS (.m3u8) রেজোলিউশন/কোয়ালিটি সিলেক্টর (Auto/360p/480p/720p/1080p), ডাবল-ট্যাপ ±10s স্কিপ, 0.5x–3x স্পিড, Hold-to-2x, বাম-ডান সোয়াইপে Brightness/Volume, Screen Lock (🔒), Keep Screen On, অটো-ল্যান্ডস্কেপ, Fit/Fill/Stretch, PiP ও ১-ট্যাপ ভিডিও ডাউনলোড",
+      "ইচ্ছামতো অন/অফ সুইচ: Browser Settings এবং Notiva Settings → Browser থেকে 'Pro Video Player' যেকোনো সময় অন বা অফ রাখা যাবে"
     ],
     "en": [
-      "Leak-proof permanent Inbuilt Tor Browser: removed slow Free Public Proxy tab and built a dedicated 'Tor & Privacy Hub'",
-      "Fixed IP/Country leak & zero DNS leak: Tor now runs HTTPTunnelPort (:18118) for WebView + SOCKS5 (:19050) for Java IP check, downloads & favicons — Tor Hub, Privacy Shield & Floating Pill display the real Tor Exit Country flag & verified Tor IP",
-      "1-tap 'New Country / IP' (Tor ControlPort SIGNAL NEWNYM): switch to a fresh exit country & IP without restarting Tor, plus a direct 'Verify on Tor Project' button",
-      "Tor Stealth anti-fingerprinting: when Tor Mode is ON, hides real IP, country, DNS, phone model (generic UA), timezone (forced UTC), language (forced en-US), geolocation, 3rd-party cookies & WebRTC IP"
+      "Built-in Native Pro Video Player: automatically detects playable web videos (MP4/WebM/HLS .m3u8) inside Notiva Browser and floats a 1-tap '🎬 Pro Player' pill (plus Tools menu option) forwarding cookies, referer & playback position",
+      "YouTube-style non-destructive 16:9 Floating Frame Preview while scrubbing: dragging the timeline displays a white-bordered 16:9 live decoded video frame + timestamp pill above your finger without jumping the main video until release (with LRU frame cache & pre-warming)",
+      "Full Pro Playback Controls: live Buffered % bar & badge, HLS (.m3u8) Quality/Resolution picker (Auto/360p/480p/720p/1080p), double-tap ±10s skip, 0.5x–3x speed sheet, Hold-to-2x, Brightness & Volume swipe gestures, Screen Lock (🔒), Keep Screen On, auto-landscape, Fit/Fill/Stretch zoom, PiP & 1-tap video download",
+      "Toggleable ON/OFF switch: enable or disable 'Pro Video Player' anytime in Browser Settings and Notiva Settings → Browser"
     ]
   }
 }
