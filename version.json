@@ -1,28 +1,30 @@
 {
-  "versionCode": 15,
-  "versionName": "2.6",
+  "versionCode": 17,
+  "versionName": "2.8",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 2798001,
-  "sha256": "60de74c6e19ac4702d0a3b2301e4dbc6531092e833c41f48b888f6fdac8cfb74",
+  "size": 2834865,
+  "sha256": "4978732277edbaabe402bfc7db39ee83c067fa27817001894f66ac75e7d71191",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "পূর্ণাঙ্গ ইনবিল্ট Notiva ব্রাউজার: মাল্টি-ট্যাব সুইচার, ইনকগনিটো (Private) ট্যাব, বুকমার্ক, সার্চযোগ্য হিস্টোরি (সিঙ্গেল/সব ডিলিট), ডাউনলোড লিস্ট, পেজে খোঁজা (Find in page), ডেস্কটপ সাইট, স্টার্ট পেজ (Speed Dial)",
-      "ভিডিও প্লেব্যাক আপগ্রেড: যেকোনো ওয়েবসাইটের ভিডিও ফুলস্ক্রিন, হাফস্ক্রিন, অটো-ল্যান্ডস্কেপ ও Picture-in-Picture (PiP) মোডে চলবে",
-      "বিল্ট-ইন অ্যাড ও পপআপ ব্লকার: বিজ্ঞাপন নেটওয়ার্ক, ট্র্যাকার, পপ-আন্ডার ও অ্যাড স্লট ব্লক করে দ্রুত পেজ লোড",
-      "Settings → Browser নতুন সেকশন: সরাসরি ব্রাউজার/Private ট্যাব খোলা, অ্যাড-ব্লক, পপআপ ব্লক, সার্চ ইঞ্জিন (Google, DuckDuckGo, Bing, Brave), ডেস্কটপ মোড, হিস্টোরি ও বুকমার্ক ম্যানেজমেন্ট",
-      "হোম স্ক্রিনের সাইড মেনু (Drawer) ও ⋮ মেনু থেকেও এক ট্যাপে Notiva Browser খোলা যাবে",
-      "ব্যাকআপ আপগ্রেড: এনক্রিপ্টেড .notiva ব্যাকআপে ব্রাউজার ডেটা (হিস্টোরি, বুকমার্ক ও সেটিংস) নেওয়ার আলাদা অপশন"
+      "ফিউচারিস্টিক প্রফেশনাল Notiva ব্রাউজার: Notiva-র নিজস্ব লোগোসহ মিনিমাল হোমপেজ, কাস্টম ভেক্টর আইকন, ৫×২ রাউন্ডেড বটম গ্রিড মেনু ও সম্পূর্ণ ইন-ব্রাউজার থিমড প্যানেল (কোনো পুরোনো গ্রে পপআপ নয়)",
+      "Privacy Shield ও লাইভ VPN স্ট্যাটাস: ব্রাউজারের ভেতরেই দেখা যাবে VPN Mode ON না OFF এবং কোন দেশের সার্ভার ও IP-তে কানেক্টেড; সাথে WebRTC IP লিক ব্লক, ট্র্যাকার URL ক্লিনার, DNT/GPC হেডার ও ৩য়-পক্ষ কুকি ব্লক (অন/অফ সুইচসহ)",
+      "Website Permission Guard: কোনো ওয়েবসাইট ক্যামেরা, মাইক্রোফোন, লোকেশন বা WebRTC পারমিশন চাইলে সাথে সাথে ইন-ব্রাউজার পপআপ এসে Block/Allow জিজ্ঞেস করবে",
+      "রিয়েল ওয়েবসাইট লোগো (ফ্যাভিকন): হিস্টোরি, বুকমার্ক, ট্যাব সুইচার, হোমপেজ ও অ্যাড্রেস বারে YouTube, Google, GitHub-সহ সব সাইটের আসল লোগো",
+      "পূর্ণাঙ্গ ডাউনলোড ম্যানেজার: ডাউনলোড কনফার্মেশন পপআপ (নাম এডিট), Phone Downloads বা Notiva-তে সেভ, লাইভ প্রোগ্রেস বার ও ডাউনলোড লিস্ট থেকে সরাসরি ওপেন",
+      "স্ক্যান ও Google ইমেজ সার্চ: Google Lens, Google Image Search, Voice Search এবং যেকোনো ছবিতে লং-প্রেসে সরাসরি Google Lens রিভার্স সার্চ ও ডাউনলোড",
+      "এক্সিট কনফার্মেশন ও ডার্ক ওয়েব পেজ: ব্রাউজার থেকে বের হওয়ার সময় কুইট কনফার্মেশন পপআপ (ব্রাউজার Settings ও Notiva Settings → Browser থেকে অন/অফ করা যাবে)"
     ],
     "en": [
-      "Full built-in Notiva Browser: multi-tab switcher, Incognito (Private) tabs, bookmarks, searchable history (delete single or all), downloads list, Find in page, Desktop site, and Start Page (Speed Dial)",
-      "Full video playback: fullscreen, half-screen, auto-landscape, and Picture-in-Picture (PiP) support on any site",
-      "Built-in Ad & pop-up blocker: fast O(1) domain blocker + cosmetic filter for ads, trackers and pop-unders",
-      "New Settings → Browser section: launch Browser or Private tab directly, configure ad block, pop-up block, search engine (Google, DuckDuckGo, Bing, Brave), desktop mode, history & bookmarks",
-      "Quick 1-tap Notiva Browser shortcut added to the Home drawer and ⋮ menu",
-      "Backup upgrade: optional 'Include browser data' toggle saves & restores history, bookmarks and browser settings in encrypted .notiva backups"
+      "Futuristic Notiva Browser redesign: clean minimalist homepage with Notiva's official logo, crisp vector icons, 5×2 rounded bottom grid menu, and seamless in-browser themed panels for History, Bookmarks, Downloads, Tabs & Settings (zero legacy system popups)",
+      "Privacy Shield & Live VPN Status: detects external VPN ON/OFF and shows connected country (with flag), public IP & ISP inside Privacy Shield & VPN; blocks WebRTC IP leaks, strips URL trackers (utm, fbclid, gclid), sends DNT/GPC headers & blocks 3rd-party cookies (with ON/OFF toggles)",
+      "Website Permission Guard: pops up an in-browser Block/Allow guard whenever any site requests Camera, Microphone, Location or WebRTC access",
+      "Real website favicons everywhere: History, Bookmarks, Tab Switcher, Homepage and address bar display real site logos with local caching",
+      "Full Download Manager: download confirmation sheet with editable filename, Save to Phone Downloads or Save to Notiva, live progress bars, open & delete files",
+      "Scan & Google Image Search: Google Lens, Google Image Search, Voice Search, plus long-press any image for Google Lens reverse search & download",
+      "Toggleable Exit Confirmation and Dark Web Pages night reader mode (configurable in Browser Settings and Notiva Settings → Browser)"
     ]
   }
 }
