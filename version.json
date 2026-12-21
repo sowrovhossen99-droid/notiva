@@ -1,30 +1,26 @@
 {
-  "versionCode": 17,
-  "versionName": "2.8",
+  "versionCode": 18,
+  "versionName": "2.9",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 2834865,
-  "sha256": "4978732277edbaabe402bfc7db39ee83c067fa27817001894f66ac75e7d71191",
+  "size": 2896305,
+  "sha256": "38d62432b9f601f4841d68406fddbce54ad9641ac7d3244f82429301a573f2a0",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "ফিউচারিস্টিক প্রফেশনাল Notiva ব্রাউজার: Notiva-র নিজস্ব লোগোসহ মিনিমাল হোমপেজ, কাস্টম ভেক্টর আইকন, ৫×২ রাউন্ডেড বটম গ্রিড মেনু ও সম্পূর্ণ ইন-ব্রাউজার থিমড প্যানেল (কোনো পুরোনো গ্রে পপআপ নয়)",
-      "Privacy Shield ও লাইভ VPN স্ট্যাটাস: ব্রাউজারের ভেতরেই দেখা যাবে VPN Mode ON না OFF এবং কোন দেশের সার্ভার ও IP-তে কানেক্টেড; সাথে WebRTC IP লিক ব্লক, ট্র্যাকার URL ক্লিনার, DNT/GPC হেডার ও ৩য়-পক্ষ কুকি ব্লক (অন/অফ সুইচসহ)",
-      "Website Permission Guard: কোনো ওয়েবসাইট ক্যামেরা, মাইক্রোফোন, লোকেশন বা WebRTC পারমিশন চাইলে সাথে সাথে ইন-ব্রাউজার পপআপ এসে Block/Allow জিজ্ঞেস করবে",
-      "রিয়েল ওয়েবসাইট লোগো (ফ্যাভিকন): হিস্টোরি, বুকমার্ক, ট্যাব সুইচার, হোমপেজ ও অ্যাড্রেস বারে YouTube, Google, GitHub-সহ সব সাইটের আসল লোগো",
-      "পূর্ণাঙ্গ ডাউনলোড ম্যানেজার: ডাউনলোড কনফার্মেশন পপআপ (নাম এডিট), Phone Downloads বা Notiva-তে সেভ, লাইভ প্রোগ্রেস বার ও ডাউনলোড লিস্ট থেকে সরাসরি ওপেন",
-      "স্ক্যান ও Google ইমেজ সার্চ: Google Lens, Google Image Search, Voice Search এবং যেকোনো ছবিতে লং-প্রেসে সরাসরি Google Lens রিভার্স সার্চ ও ডাউনলোড",
-      "এক্সিট কনফার্মেশন ও ডার্ক ওয়েব পেজ: ব্রাউজার থেকে বের হওয়ার সময় কুইট কনফার্মেশন পপআপ (ব্রাউজার Settings ও Notiva Settings → Browser থেকে অন/অফ করা যাবে)"
+      "ইন-ব্রাউজার প্রফেশনাল VPN, Proxy ও Tor হাব (ডিফল্ট OFF — ইচ্ছামতো অন/অফ): গ্লোয়িং পাওয়ার বাটন, লাইভ সেশন টাইমার ও অটো-সুইচ সার্ভার",
+      "মাল্টি-কান্ট্রি ফ্রি প্রক্সি সার্ভার: Fastest (Auto), USA, India, UK, Germany, Netherlands, Singapore, Japan, France, Canada, Australia — প্রতিটি দেশে একাধিক লাইভ সার্ভার ও রিয়েল পিং (ms) টেস্টার, কাস্টম HTTP/SOCKS5 প্রক্সি সাপোর্ট এবং স্মার্ট Auto-Switch",
+      "Tor নেটওয়ার্ক মোড (Orbot): ১ ট্যাপে শুধু Notiva Browser-কে Tor নেটওয়ার্কে (127.0.0.1:9050) চালানো যাবে",
+      "ড্র্যাগেবল ফ্লোটিং VPN বাটন: প্রক্সি, Tor বা VPN অন থাকলে স্ক্রিনে ভাসমান ইন্ডিকেটর — ডিসপ্লের যেকোনো জায়গায় সরানো যাবে, ট্যাপে কুইক সুইচ/ডিসকানেক্ট এবং সেটিংস থেকে অন/অফ করা যাবে",
+      "ফুলস্ক্রিন ভিডিও অটো-ল্যান্ডস্কেপ: যেকোনো ওয়েবসাইটে ভিডিও ফুলস্ক্রিন করলেই ফোনের Auto-Rotate অফ থাকলেও অটোমেটিক হরিজন্টাল (ল্যান্ডস্কেপ) মোডে চলে যাবে"
     ],
     "en": [
-      "Futuristic Notiva Browser redesign: clean minimalist homepage with Notiva's official logo, crisp vector icons, 5×2 rounded bottom grid menu, and seamless in-browser themed panels for History, Bookmarks, Downloads, Tabs & Settings (zero legacy system popups)",
-      "Privacy Shield & Live VPN Status: detects external VPN ON/OFF and shows connected country (with flag), public IP & ISP inside Privacy Shield & VPN; blocks WebRTC IP leaks, strips URL trackers (utm, fbclid, gclid), sends DNT/GPC headers & blocks 3rd-party cookies (with ON/OFF toggles)",
-      "Website Permission Guard: pops up an in-browser Block/Allow guard whenever any site requests Camera, Microphone, Location or WebRTC access",
-      "Real website favicons everywhere: History, Bookmarks, Tab Switcher, Homepage and address bar display real site logos with local caching",
-      "Full Download Manager: download confirmation sheet with editable filename, Save to Phone Downloads or Save to Notiva, live progress bars, open & delete files",
-      "Scan & Google Image Search: Google Lens, Google Image Search, Voice Search, plus long-press any image for Google Lens reverse search & download",
-      "Toggleable Exit Confirmation and Dark Web Pages night reader mode (configurable in Browser Settings and Notiva Settings → Browser)"
+      "Pro In-Browser VPN, Proxy & Tor Hub (OFF by default — toggle ON/OFF anytime): glowing power orb, live session timer, and Smart Auto-Switch",
+      "Multi-country free proxy pool: Fastest (Auto), USA, India, UK, Germany, Netherlands, Singapore, Japan, France, Canada, Australia — multiple live TCP-pinged servers per country (ms), Custom HTTP/SOCKS5 proxy, and automatic failover switching",
+      "Tor Network Mode (via Orbot 127.0.0.1:9050): 1-tap connect/disconnect routing only Notiva Browser through Tor",
+      "Draggable Floating VPN indicator pill: floats anywhere on the browser screen when Proxy, Tor or VPN is active; tap for Quick Switch / Disconnect, and toggleable ON/OFF in Settings",
+      "Fullscreen Video Auto-Landscape fix: tapping fullscreen on any web video now automatically rotates to horizontal landscape even when phone Auto-Rotate is OFF"
     ]
   }
 }
