@@ -1,14 +1,16 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.9.1",
   "minCode": 0,
   "date": "2026-12-21",
   "size": 460695,
-  "sha256": "b3f2ce797965c34df00fe08f4aeb720b669040b583f61d445e709d1e005d0810",
+  "sha256": "baf1065fd73906c8bbe0293c3e5a0a4e8e3cdcd4e42e9ab35a77cb7fa58871ca",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
+      "একই ভিডিও অন্য প্ল্যাটফর্মে: লিংকগুলো এক ক্যাপসুলে / চিহ্ন দিয়ে জোড়া দেখায় (YouTube / Facebook); এডিটে Video details থেকে চালু করা যায়",
+      "কোয়ালিটি আর সময়ের লেবেল আরও ছোট, লিংকের বাম কোণায় ভাসমান, পুরো লেখা স্পষ্ট দেখা যায়",
       "লিংকে ভিডিওর কোয়ালিটি (4K, FHD, HD, SD, 360p, 240p বা নিজের লেখা) আর কত মিনিট, লিংকের কোণায় ছোট করে দেখায়",
       "প্রতিটি নামের পাশে ছোট এডিট বাটন: পুরো লিস্ট না খুলে শুধু ওই নামটি এডিট করা যায়",
       "Move মেনু নতুন ডিজাইনে: আইকন আর এক লাইনে কী হবে লেখা",
@@ -16,6 +18,8 @@
       "লিংক লিস্টের উপরের বাটন কমিয়ে সহজ করা হয়েছে (Share, Copy all, Open all ⋯ মেনুতে)"
     ],
     "en": [
+      "Same video on another platform: the links show joined in one capsule with a slash (YouTube / Facebook); turn it on in Video details while editing",
+      "The quality and length tag is smaller, floats on the link's top-left corner, and is fully readable",
       "Links can show a video's quality (4K, FHD, HD, SD, 360p, 240p or your own) and length, small on the link's corner",
       "A small edit button on each name: edit just that name without opening the whole list",
       "Move menus redesigned: an icon and one line on what each choice does",
