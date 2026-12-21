@@ -1,24 +1,24 @@
 {
-  "versionCode": 23,
-  "versionName": "3.4",
+  "versionCode": 24,
+  "versionName": "3.5",
   "minCode": 0,
   "date": "2026-12-22",
-  "size": 12534399,
-  "sha256": "b2452187016851cabacd73574008e8189f9fa69deff4bac3337d2f216dbc0623",
+  "size": 14910079,
+  "sha256": "27644fcd030146c3ba3be1fbc31448808692d91c94486c42e7d828d4db2255e5",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "ফ্লোটিং আপডেট পপআপ ও ৪-থ্রেড হাই-স্পিড আপডেটার: নতুন ভার্সন এলেই অ্যাপের উপরে ফ্লোটিং কার্ড দেখাবে (Update now / Later / ✕); পুরনো স্লো DownloadManager সরিয়ে ৪-কানেকশন প্যারালাল হাই-স্পিড ডাউনলোডার + লাইভ MB/s স্পিড যোগ হয়েছে",
-      "পার্মানেন্ট ব্যাকগ্রাউন্ড Tor সার্ভিস (TorForegroundService) ও ক্র্যাশ ফিক্স: ব্রাউজার আলাদা টাস্কে নেওয়া হয়েছে — নোটে যান, অন্য অ্যাপে যান বা স্ক্রিন অফ করুন, ম্যানুয়ালি Disconnect না করা পর্যন্ত Tor ও ট্যাব কখনোই বন্ধ হবে না; WebView রেন্ডারার রিকভারি ও থ্রেড-সেফ MediaPlayer ফিক্সে হঠাৎ ক্র্যাশ বন্ধ হয়েছে",
-      "LocalVideoProxy + Site Video Fix + Direct URL পেস্ট: প্রতিটি .m3u8/.ts/.mp4 রিকোয়েস্টে আসল Referer/Origin/Cookie ও Tor SOCKS5 পাঠিয়ে 403 এরর ফিক্স; Tools-এ '🎬 Site Video Fix (Chrome mode)', '🎬 Play Direct Video URL' পেস্ট এবং Pro Player-এ External (MX/VLC) বাটন যোগ হয়েছে",
-      "শুধুমাত্র হোল্ড-টু-প্রিভিউ কর্নার মিনি-প্লেয়ার: আনওয়ান্টেড অ্যাড/ব্যাকগ্রাউন্ড ভিডিও অটো পপআপ সম্পূর্ণ বন্ধ — এখন শুধু আপনি যে ভিডিও বা থাম্বনেইলে ১–২ সেকেন্ড চাপ দিয়ে ধরে রাখবেন কেবল সেটিরই ১৫ সেকেন্ডের কর্নার প্রিভিউ চলবে"
+      "অফিসিয়াল Google Media3 ExoPlayer ইঞ্জিন: পুরনো Android MediaPlayer বাদ দিয়ে আসল Google ExoPlayer (MP4 + WebM + MKV + আধুনিক fMP4/AES-128 HLS .m3u8 + MPEG-DASH .mpd) যুক্ত করা হয়েছে — এখন ৯৯% ওয়েবসাইটের ভিডিও স্মুথলি লোড ও প্লে হবে",
+      "আসল 1080p/720p HD রেজোলিউশন ও মিনিট ডিটেকশন: Pro Player-এ এখন লাইভ Video Quality (Now 1080p — 1080p HD · 6.2 Mbps, 720p HD, 480p, 360p) সিমলেস ট্র্যাক সুইচিং আছে; Sources ও Pro Player পিলে প্রতিটি ভিডিওর রেজোলিউশন ও মিনিট (যেমন 1080p · 14:25) স্পষ্ট দেখাবে",
+      "হোল্ড-টু-প্রিভিউ ফ্লোটিং উইন্ডো ফিক্স: WebView-এর ৫০০ms ডিফল্ট লিংক/ইমেজ মেনু আটকে রেখে এখন ভিডিও বা থাম্বনেইলে চাপ ধরে রাখলেই কর্নারে ExoPlayer-চালিত ১৫-সেকেন্ড ফ্লোটিং মিনি-প্রিভিউ চালু হবে (কোনো অবাঞ্ছিত পপআপ আসবে না)",
+      "স্মার্ট ডাইরেক্ট ভিডিও URL পেস্ট ও ক্লিয়ার এরর পপআপ: Tools-এ ১-ট্যাপ Paste বাটনসহ যেকোনো .mp4/.m3u8 বা ওয়েবপেজ লিংক দিলেই অটো HD ভিডিও স্ক্যান করে Pro Player-এ চলবে; আর কোনো সাইট DRM-ব্লকড হলে স্পষ্ট বাংলা/ইংরেজি পপআপে Retry, MX/VLC ও Back অপশন দেখাবে"
     ],
     "en": [
-      "Floating Update Popup & 4-Thread Turbo Updater: new versions pop up in a sleek floating top card right on launch (Update now / Later / ✕ dismiss); replaced slow Android DownloadManager with a 4-connection parallel HTTP Range downloader showing live MB/s speed and zero double copies",
-      "Permanent Background Tor Service (TorForegroundService) & Zero-Crash Hardening: BrowserActivity now runs in its own taskAffinity + dedicated Android Foreground Service so switching to Notes, other apps or screen-off NEVER kills Tor or open tabs until you manually Disconnect; added WebView onRenderProcessGone recovery and thread-safe MediaPlayer guards",
-      "LocalVideoProxy + Site Video Fix + Direct Video URL Paste: built-in 127.0.0.1 streaming proxy rewrites HLS .m3u8 playlists & forwards exact Referer/Origin/Cookie + active Tor SOCKS5 to eliminate 403/IP-mismatch errors; added 1-tap 'Site Video Fix (Chrome mode)', 'Play Direct Video URL' & External Player (MX/VLC) button",
-      "Hold-Only Corner Mini-Preview (Zero Ad Auto-Popups): removed background auto-trigger completely — corner 15s mini-preview now opens ONLY when you deliberately press & hold (1–2s) on a video or thumbnail"
+      "Official Google Media3 ExoPlayer Engine: upgraded both Pro Video Player and Corner Mini-Preview from legacy Android MediaPlayer to Google Media3 ExoPlayer 1.4.1 (MP4, WebM, MKV, modern fMP4 & AES-128 HLS .m3u8, and MPEG-DASH .mpd)",
+      "True 1080p/720p HD Track Switching + Resolution & Duration Display: seamless native ExoPlayer HD quality selector (1080p HD / 720p HD / 480p / 360p with Mbps bitrates) plus exact resolution & duration (e.g. 1080p · 14:25) shown in Sources & Pro Player pill",
+      "Fixed 500ms Long-Press Collision for Corner Mini-Preview: holding on any video or thumbnail now opens the ExoPlayer-powered 15s floating corner mini-preview instead of being hijacked by the browser's default Link/Image popup",
+      "Smart Direct Video URL Paste + Clear Unplayable Popup: added 1-tap Paste button + auto webpage HD video scanner for pasted URLs; truly DRM-protected or blocked streams now show a clear popup with Retry, External Player (MX/VLC) & Back to Browser"
     ]
   }
 }
