@@ -1,26 +1,24 @@
 {
-  "versionCode": 18,
-  "versionName": "2.9",
+  "versionCode": 19,
+  "versionName": "3.0",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 2896305,
-  "sha256": "38d62432b9f601f4841d68406fddbce54ad9641ac7d3244f82429301a573f2a0",
+  "size": 12497535,
+  "sha256": "363ae022ff4e6be5b2bc71d37f1aae9b71fc52043702103a91e3b2ecdd68dae5",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "ইন-ব্রাউজার প্রফেশনাল VPN, Proxy ও Tor হাব (ডিফল্ট OFF — ইচ্ছামতো অন/অফ): গ্লোয়িং পাওয়ার বাটন, লাইভ সেশন টাইমার ও অটো-সুইচ সার্ভার",
-      "মাল্টি-কান্ট্রি ফ্রি প্রক্সি সার্ভার: Fastest (Auto), USA, India, UK, Germany, Netherlands, Singapore, Japan, France, Canada, Australia — প্রতিটি দেশে একাধিক লাইভ সার্ভার ও রিয়েল পিং (ms) টেস্টার, কাস্টম HTTP/SOCKS5 প্রক্সি সাপোর্ট এবং স্মার্ট Auto-Switch",
-      "Tor নেটওয়ার্ক মোড (Orbot): ১ ট্যাপে শুধু Notiva Browser-কে Tor নেটওয়ার্কে (127.0.0.1:9050) চালানো যাবে",
-      "ড্র্যাগেবল ফ্লোটিং VPN বাটন: প্রক্সি, Tor বা VPN অন থাকলে স্ক্রিনে ভাসমান ইন্ডিকেটর — ডিসপ্লের যেকোনো জায়গায় সরানো যাবে, ট্যাপে কুইক সুইচ/ডিসকানেক্ট এবং সেটিংস থেকে অন/অফ করা যাবে",
-      "ফুলস্ক্রিন ভিডিও অটো-ল্যান্ডস্কেপ: যেকোনো ওয়েবসাইটে ভিডিও ফুলস্ক্রিন করলেই ফোনের Auto-Rotate অফ থাকলেও অটোমেটিক হরিজন্টাল (ল্যান্ডস্কেপ) মোডে চলে যাবে"
+      "এক্সপেরিমেন্টাল ইনবিল্ট Tor ইঞ্জিন: কোনো আলাদা Orbot অ্যাপ ছাড়াই সরাসরি Notiva Browser-এর ভেতর থেকে ১ ট্যাপে Tor নেটওয়ার্ক চালু করুন (রেন্ডম দেশের IP ও হাই প্রাইভেসি; অফ থাকলে ০% ব্যাটারি খরচ; চাইলে পরে আবার আগের ৩ MB ভার্সনে ফেরা যাবে)",
+      "ব্যাকগ্রাউন্ডে ব্রাউজার ও VPN/Tor চালু থাকবে: ব্রাউজার থেকে নোট অ্যাপে ফিরে এলেও খোলা ট্যাব, ডাউনলোড এবং চালু থাকা Proxy/Tor বন্ধ হবে না—আবার ব্রাউজারে ঢুকলেই যেখান থেকে রেখেছিলেন সেখান থেকেই চলবে (শুধু Quit করলে বা রিসেন্ট অ্যাপ থেকে সরালে বন্ধ হবে)",
+      "এক্সিট/কুইট কনফার্মেশন অপশন সবার উপরে: Browser Settings ও Notiva Settings → Browser-এর একদম উপরে 'Confirm before exiting' সুইচ; অন থাকলে 'Switch to Notes (Keep Running)' ও 'Quit Browser' পপআপ দেখাবে, অফ থাকলে কোনো পপআপ ছাড়াই বের হবে",
+      "পরিষ্কার নোট অ্যাপ সেটিংস: নোট অ্যাপের Settings → Browser থেকে ব্রাউজার হিস্টোরি ও বুকমার্ক সরানো হয়েছে—এগুলো এখন শুধু ইনবিল্ট ব্রাউজারের ভেতরেই থাকবে (ব্যাকআপে আগের মতোই অপশন থাকবে)"
     ],
     "en": [
-      "Pro In-Browser VPN, Proxy & Tor Hub (OFF by default — toggle ON/OFF anytime): glowing power orb, live session timer, and Smart Auto-Switch",
-      "Multi-country free proxy pool: Fastest (Auto), USA, India, UK, Germany, Netherlands, Singapore, Japan, France, Canada, Australia — multiple live TCP-pinged servers per country (ms), Custom HTTP/SOCKS5 proxy, and automatic failover switching",
-      "Tor Network Mode (via Orbot 127.0.0.1:9050): 1-tap connect/disconnect routing only Notiva Browser through Tor",
-      "Draggable Floating VPN indicator pill: floats anywhere on the browser screen when Proxy, Tor or VPN is active; tap for Quick Switch / Disconnect, and toggleable ON/OFF in Settings",
-      "Fullscreen Video Auto-Landscape fix: tapping fullscreen on any web video now automatically rotates to horizontal landscape even when phone Auto-Rotate is OFF"
+      "Experimental Inbuilt Tor Engine: built directly into Notiva (Guardian Project Tor 0.4.9.18.1, no external Orbot app needed) — 1-tap connect with live bootstrap progress, random-country IP & high privacy (0% overhead when OFF; fully modular & reversible)",
+      "Persistent Browser + VPN/Tor across Notes switches: returning to your Notes keeps all open browser tabs, downloads, and active Proxy/Tor running in the background until you explicitly tap Quit Browser or swipe the app from Recents",
+      "Prominent Exit Confirmation toggle: 'Confirm before exiting' moved right to the top of Browser Settings and Notiva Settings → Browser; when ON shows 'Switch to Notes (Keep Running)' vs 'Quit Browser' sheet, when OFF switches/quits with no popup",
+      "Cleaner Notes Settings: removed Browser History & Bookmarks rows from the Notes app Settings — History & Bookmarks now live cleanly inside Notiva Browser only (encrypted backup option preserved)"
     ]
   }
 }
