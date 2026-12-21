@@ -1,24 +1,24 @@
 {
-  "versionCode": 22,
-  "versionName": "3.3",
+  "versionCode": 23,
+  "versionName": "3.4",
   "minCode": 0,
   "date": "2026-12-22",
-  "size": 12522111,
-  "sha256": "31b777847b1d3d371b92d68514cd61feb4f32e77b89718a49ab96d2e43bcf9ee",
+  "size": 12534399,
+  "sha256": "b2452187016851cabacd73574008e8189f9fa69deff4bac3337d2f216dbc0623",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "অটো ফ্লোটিং কর্নার ১৫-সেকেন্ড মিনি-প্রিভিউ প্লেয়ার: ব্রাউজারে লিস্টেড ভিডিওতে ট্যাপ বা ১–২ সেকেন্ড চেপে ধরলে কর্নারে ড্র্যাগেবল 16:9 ফ্লোটিং মিনি-প্লেয়ারে ১৫ সেকেন্ডের লাইভ প্রিভিউ চলবে (মিউট/আনমিউট, ফুলস্ক্রিন এক্সপ্যান্ড ⛶ ও ক্লোজ ✕ বাটনসহ)",
-      "মূল ভিডিও লোড আপগ্রেড: Fetch/XHR হুক + ক্রস-অরিজিন আইফ্রেম থেকে আসল Referer/Origin/Cookie ক্যাপচার, HTTP রিডাইরেক্ট রিজলভার, শর্ট প্রিভিউ বাদ দিয়ে মূল ভিডিও (HLS/MP4) র‍্যাংকিং, মাল্টি-স্ট্রিম অটো-ফলব্যাক, 'Sources' পিকার ও ফুলস্ক্রিন ইন্টারসেপ্ট বাটন",
-      "বড় ও স্পষ্ট 240×135dp 16:9 লাইভ ফ্রেম প্রিভিউ (MP4 ও HLS .m3u8 উভয়েই!): টাইমলাইনে ট্যাপ বা ড্র্যাগ করলে মেইন ভিডিও না থামিয়েই বড় সাদা-বর্ডার বক্সে আসল ফিউচার ফ্রেম + টাইমস্ট্যাম্প (+০৫:০৪) দেখাবে — এখন HLS .m3u8 স্ট্রিমেও লাইভ ফ্রেম ডিকোড হবে",
-      "বটম মেনুতে 'Back to Notes' আইকন ও Tor স্ক্রিন-অফ কন্ট্রোল: পাওয়ার (⏻) বাটনের পাশেই Notes (📝) আইকনে ১ ট্যাপে নোটে ফিরুন (ব্রাউজার, ট্যাব ও Tor ব্যাকগ্রাউন্ডে চালু থাকবে); নতুন 'Turn off Tor on screen off' সেটিং যোগ হয়েছে"
+      "ফ্লোটিং আপডেট পপআপ ও ৪-থ্রেড হাই-স্পিড আপডেটার: নতুন ভার্সন এলেই অ্যাপের উপরে ফ্লোটিং কার্ড দেখাবে (Update now / Later / ✕); পুরনো স্লো DownloadManager সরিয়ে ৪-কানেকশন প্যারালাল হাই-স্পিড ডাউনলোডার + লাইভ MB/s স্পিড যোগ হয়েছে",
+      "পার্মানেন্ট ব্যাকগ্রাউন্ড Tor সার্ভিস (TorForegroundService) ও ক্র্যাশ ফিক্স: ব্রাউজার আলাদা টাস্কে নেওয়া হয়েছে — নোটে যান, অন্য অ্যাপে যান বা স্ক্রিন অফ করুন, ম্যানুয়ালি Disconnect না করা পর্যন্ত Tor ও ট্যাব কখনোই বন্ধ হবে না; WebView রেন্ডারার রিকভারি ও থ্রেড-সেফ MediaPlayer ফিক্সে হঠাৎ ক্র্যাশ বন্ধ হয়েছে",
+      "LocalVideoProxy + Site Video Fix + Direct URL পেস্ট: প্রতিটি .m3u8/.ts/.mp4 রিকোয়েস্টে আসল Referer/Origin/Cookie ও Tor SOCKS5 পাঠিয়ে 403 এরর ফিক্স; Tools-এ '🎬 Site Video Fix (Chrome mode)', '🎬 Play Direct Video URL' পেস্ট এবং Pro Player-এ External (MX/VLC) বাটন যোগ হয়েছে",
+      "শুধুমাত্র হোল্ড-টু-প্রিভিউ কর্নার মিনি-প্লেয়ার: আনওয়ান্টেড অ্যাড/ব্যাকগ্রাউন্ড ভিডিও অটো পপআপ সম্পূর্ণ বন্ধ — এখন শুধু আপনি যে ভিডিও বা থাম্বনেইলে ১–২ সেকেন্ড চাপ দিয়ে ধরে রাখবেন কেবল সেটিরই ১৫ সেকেন্ডের কর্নার প্রিভিউ চলবে"
     ],
     "en": [
-      "Auto Floating Corner 15s Mini-Preview Player: tapping a listed video preview or holding (1–2s) on any video card automatically launches a draggable 16:9 floating corner mini-player for 15 seconds with Mute/Unmute, Expand to Full Pro Player (⛶) & Close (✕)",
-      "Universal Main Video Loader Upgrade: Fetch/XHR stream hook + exact cross-origin iframe Referer/Origin/Cookie capture, HTTP redirect resolver with Set-Cookie merging, smart Main-vs-Preview stream ranking, multi-stream auto-fallback, Sources picker & fullscreen intercept button",
-      "Bigger, Clearer 240×135dp 16:9 Live Frame Preview on BOTH MP4 & HLS (.m3u8): tapping or dragging the timeline shows a large white-bordered 16:9 live decoded frame + timestamp delta pill (e.g. 5:13 +5:04) on both progressive MP4s AND adaptive HLS .m3u8 streams without interrupting playback",
-      "1-Tap 'Back to Notes' Icon & Tor Screen-Off Control: new Notes (📝) icon right beside Power (⏻) in the bottom menu switches to Notes while keeping Browser tabs & Tor running in background; added 'Turn off Tor on screen off' and 'Auto corner mini-preview' settings"
+      "Floating Update Popup & 4-Thread Turbo Updater: new versions pop up in a sleek floating top card right on launch (Update now / Later / ✕ dismiss); replaced slow Android DownloadManager with a 4-connection parallel HTTP Range downloader showing live MB/s speed and zero double copies",
+      "Permanent Background Tor Service (TorForegroundService) & Zero-Crash Hardening: BrowserActivity now runs in its own taskAffinity + dedicated Android Foreground Service so switching to Notes, other apps or screen-off NEVER kills Tor or open tabs until you manually Disconnect; added WebView onRenderProcessGone recovery and thread-safe MediaPlayer guards",
+      "LocalVideoProxy + Site Video Fix + Direct Video URL Paste: built-in 127.0.0.1 streaming proxy rewrites HLS .m3u8 playlists & forwards exact Referer/Origin/Cookie + active Tor SOCKS5 to eliminate 403/IP-mismatch errors; added 1-tap 'Site Video Fix (Chrome mode)', 'Play Direct Video URL' & External Player (MX/VLC) button",
+      "Hold-Only Corner Mini-Preview (Zero Ad Auto-Popups): removed background auto-trigger completely — corner 15s mini-preview now opens ONLY when you deliberately press & hold (1–2s) on a video or thumbnail"
     ]
   }
 }
