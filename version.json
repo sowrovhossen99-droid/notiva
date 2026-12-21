@@ -1,34 +1,36 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.2",
+  "versionCode": 13,
+  "versionName": "2.0",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 460695,
-  "sha256": "3ae7fe73898d2e9a6bcabfbcb2a50816754b143468925b644c17459dd98bc5eb",
+  "size": 468887,
+  "sha256": "c8191c4436436d5ac2c967ad29b62e32ddcc830ecafeaf77282488d51894608f",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "বাগ ঠিক: একই ভিডিওর ৩টার বেশি লিংক হলে বাকিগুলো দেখা যেত না; এখন যত লিংকই হোক সব দেখায়, অনেক হলে নম্বরসহ সুন্দর তালিকায় উপর থেকে নিচে",
-      "HD আর সময়ের লেবেল ডিফল্টে আরও ছোট; Video details-এ Tag size দিয়ে একদম ছোট থেকে মাঝারি পর্যন্ত নিজের মতো করা যায়",
-      "একই ভিডিও অন্য প্ল্যাটফর্মে: লিংকগুলো এক ক্যাপসুলে / চিহ্ন দিয়ে জোড়া দেখায় (YouTube / Facebook); এডিটে Video details থেকে চালু করা যায়",
-      "কোয়ালিটি আর সময়ের লেবেল আরও ছোট, লিংকের বাম কোণায় ভাসমান, পুরো লেখা স্পষ্ট দেখা যায়",
-      "লিংকে ভিডিওর কোয়ালিটি (4K, FHD, HD, SD, 360p, 240p বা নিজের লেখা) আর কত মিনিট, লিংকের কোণায় ছোট করে দেখায়",
-      "প্রতিটি নামের পাশে ছোট এডিট বাটন: পুরো লিস্ট না খুলে শুধু ওই নামটি এডিট করা যায়",
-      "Move মেনু নতুন ডিজাইনে: আইকন আর এক লাইনে কী হবে লেখা",
-      "ফন্ট: ফোনের ফন্ট, জনপ্রিয় ফন্ট (একবার ডাউনলোড করলে অফলাইনে চলে), বাংলা ফন্ট, নিজের ফন্ট ফাইল, সংখ্যার জন্য আলাদা ফন্ট",
-      "লিংক লিস্টের উপরের বাটন কমিয়ে সহজ করা হয়েছে (Share, Copy all, Open all ⋯ মেনুতে)"
+      "কোনো নাম, লিংক বা নোট আর কাটা পড়ে না: লম্বা নাম নিজে থেকে পরের লাইনে যায়",
+      "একই ভিডিও অনেক প্ল্যাটফর্মে: নতুন ভাঁজ করা কার্ড, উপরে প্ল্যাটফর্মের রঙিন বাবল; ট্যাপ করলে অ্যানিমেশনে সব লিংক ছড়িয়ে খোলে",
+      "HD আর সময়ের ট্যাগ আরও ছোট করা যায়; সাইজ এখন এক জায়গায়, লিংক লিস্ট এডিটরের একদম উপরে, বদলালে সব জায়গায় বদলায়",
+      "Settings নতুন করে সাজানো: Security & privacy (সব লক এক জায়গায়), Appearance, Notes & links, আর সবার নিচে Backup & share",
+      "Backup পেজ নতুন অ্যানিমেটেড ডিজাইনে; এখান থেকেই অন্যের পাঠানো ফাইল (লক করা বা না) খোলা যায়",
+      "ফোল্ডার শেয়ার করলে ভেতরের ফোল্ডারসহ যায়, খুললে পাঠানো মানুষের অ্যাপের মতো একই কাঠামোয় আসে",
+      "Password recovery পেজও নতুন অ্যানিমেটেড ডিজাইনে",
+      "নতুন ফোল্ডার এখন + বাটনের ভেতরে ছোট করে; উপরের বড় আইকন সরানো হয়েছে",
+      "নোট এডিটরের নিচের টুলবার ভাঁজ হয়ে কোণার ছোট বাটনে থাকে; ট্যাপ করলে অ্যানিমেশনে খোলে, × দিলে আবার ভাঁজ হয়",
+      "Theme পেজ সহজ আর মিনিমাল: উপরে লাইভ প্রিভিউ, দুই ট্যাবে (Colors & background, Notes & text)"
     ],
     "en": [
-      "Fix: with more than 3 links of the same video the rest were hidden; now every link shows, and many are shown as a neat numbered list",
-      "The HD and length tag is smaller by default; Tag size in Video details goes from tiny to medium",
-      "Same video on another platform: the links show joined in one capsule with a slash (YouTube / Facebook); turn it on in Video details while editing",
-      "The quality and length tag is smaller, floats on the link's top-left corner, and is fully readable",
-      "Links can show a video's quality (4K, FHD, HD, SD, 360p, 240p or your own) and length, small on the link's corner",
-      "A small edit button on each name: edit just that name without opening the whole list",
-      "Move menus redesigned: an icon and one line on what each choice does",
-      "Fonts: the phone's fonts, popular fonts (download once, then offline), Bangla fonts, your own font file, and a separate font for numbers",
-      "Simpler link list header: Share, Copy all and Open all are in the ⋯ menu"
+      "No name, link or note is ever cut off: long names wrap to the next line",
+      "Same video on many platforms: a new folded card with colored platform bubbles; tap it and the links fan out with an animation",
+      "The HD and length tag can go even smaller; its size is now set in one place, at the top of the link list editor, and changes everywhere",
+      "Settings reorganized: Security & privacy (every lock in one place), Appearance, Notes & links, and Backup & share at the bottom",
+      "Backup page redesigned with animations; shared files (locked or not) open from here too",
+      "Sharing a folder includes the folders inside it, and it opens with the same structure as in the sender's app",
+      "Password recovery page redesigned with animations",
+      "New folder is now a small item under the + button; the big icon at the top is gone",
+      "The note editor's toolbar folds into a small corner button; tap to open it with an animation, × folds it again",
+      "Theme page is simple and minimal: a live preview on top and two tabs (Colors & background, Notes & text)"
     ]
   }
 }
