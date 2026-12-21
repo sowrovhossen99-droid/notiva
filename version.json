@@ -1,24 +1,24 @@
 {
-  "versionCode": 19,
-  "versionName": "3.0",
+  "versionCode": 20,
+  "versionName": "3.1",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 12497535,
-  "sha256": "363ae022ff4e6be5b2bc71d37f1aae9b71fc52043702103a91e3b2ecdd68dae5",
+  "size": 12489343,
+  "sha256": "7888487c37fb527b9b5ce18f90a7f8c366e0e55a462faa008bb6517bf1c06011",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "এক্সপেরিমেন্টাল ইনবিল্ট Tor ইঞ্জিন: কোনো আলাদা Orbot অ্যাপ ছাড়াই সরাসরি Notiva Browser-এর ভেতর থেকে ১ ট্যাপে Tor নেটওয়ার্ক চালু করুন (রেন্ডম দেশের IP ও হাই প্রাইভেসি; অফ থাকলে ০% ব্যাটারি খরচ; চাইলে পরে আবার আগের ৩ MB ভার্সনে ফেরা যাবে)",
-      "ব্যাকগ্রাউন্ডে ব্রাউজার ও VPN/Tor চালু থাকবে: ব্রাউজার থেকে নোট অ্যাপে ফিরে এলেও খোলা ট্যাব, ডাউনলোড এবং চালু থাকা Proxy/Tor বন্ধ হবে না—আবার ব্রাউজারে ঢুকলেই যেখান থেকে রেখেছিলেন সেখান থেকেই চলবে (শুধু Quit করলে বা রিসেন্ট অ্যাপ থেকে সরালে বন্ধ হবে)",
-      "এক্সিট/কুইট কনফার্মেশন অপশন সবার উপরে: Browser Settings ও Notiva Settings → Browser-এর একদম উপরে 'Confirm before exiting' সুইচ; অন থাকলে 'Switch to Notes (Keep Running)' ও 'Quit Browser' পপআপ দেখাবে, অফ থাকলে কোনো পপআপ ছাড়াই বের হবে",
-      "পরিষ্কার নোট অ্যাপ সেটিংস: নোট অ্যাপের Settings → Browser থেকে ব্রাউজার হিস্টোরি ও বুকমার্ক সরানো হয়েছে—এগুলো এখন শুধু ইনবিল্ট ব্রাউজারের ভেতরেই থাকবে (ব্যাকআপে আগের মতোই অপশন থাকবে)"
+      "লিক-প্রুফ পার্মানেন্ট ইনবিল্ট Tor ব্রাউজার: স্লো ফ্রি পাবলিক প্রক্সি সেকশন সরিয়ে ডেডিকেটেড 'Tor & Privacy Hub' বানানো হয়েছে",
+      "Tor Exit IP ও Country ফিক্স (১০০% ভেরিফাইড): Tor HTTPTunnelPort (:18118) + SOCKS5 (:19050) + Tor ControlPort (:19051) — এখন ব্রাউজার, IP চেকার, ডাউনলোড ও ফ্যাভিকন সবকিছু Tor দিয়ে যায় (০ DNS লিক), Tor Hub ও ফ্লোটিং পিলে আসল Tor দেশের পতাকা ও ভেরিফাইড Tor IP দেখাবে",
+      "১-ট্যাপ 'New Country / IP' (SIGNAL NEWNYM): Tor বন্ধ না করেই সাথে সাথে নতুন দেশ ও নতুন Tor IP নিন; সাথে 'Verify on Tor Project' (check.torproject.org) বাটন",
+      "Tor Stealth প্রোটেকশন: Tor চালু থাকলে ওয়েবসাইট আপনার আসল IP, দেশ, DNS, ফোনের মডেল, টাইমজোন (UTC ফোর্সড), ভাষা (en-US ফোর্সড), লোকেশন বা WebRTC IP কিছুই দেখতে পারবে না"
     ],
     "en": [
-      "Experimental Inbuilt Tor Engine: built directly into Notiva (Guardian Project Tor 0.4.9.18.1, no external Orbot app needed) — 1-tap connect with live bootstrap progress, random-country IP & high privacy (0% overhead when OFF; fully modular & reversible)",
-      "Persistent Browser + VPN/Tor across Notes switches: returning to your Notes keeps all open browser tabs, downloads, and active Proxy/Tor running in the background until you explicitly tap Quit Browser or swipe the app from Recents",
-      "Prominent Exit Confirmation toggle: 'Confirm before exiting' moved right to the top of Browser Settings and Notiva Settings → Browser; when ON shows 'Switch to Notes (Keep Running)' vs 'Quit Browser' sheet, when OFF switches/quits with no popup",
-      "Cleaner Notes Settings: removed Browser History & Bookmarks rows from the Notes app Settings — History & Bookmarks now live cleanly inside Notiva Browser only (encrypted backup option preserved)"
+      "Leak-proof permanent Inbuilt Tor Browser: removed slow Free Public Proxy tab and built a dedicated 'Tor & Privacy Hub'",
+      "Fixed IP/Country leak & zero DNS leak: Tor now runs HTTPTunnelPort (:18118) for WebView + SOCKS5 (:19050) for Java IP check, downloads & favicons — Tor Hub, Privacy Shield & Floating Pill display the real Tor Exit Country flag & verified Tor IP",
+      "1-tap 'New Country / IP' (Tor ControlPort SIGNAL NEWNYM): switch to a fresh exit country & IP without restarting Tor, plus a direct 'Verify on Tor Project' button",
+      "Tor Stealth anti-fingerprinting: when Tor Mode is ON, hides real IP, country, DNS, phone model (generic UA), timezone (forced UTC), language (forced en-US), geolocation, 3rd-party cookies & WebRTC IP"
     ]
   }
 }
