@@ -1,36 +1,38 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0",
+  "versionCode": 14,
+  "versionName": "2.5",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 468887,
-  "sha256": "c8191c4436436d5ac2c967ad29b62e32ddcc830ecafeaf77282488d51894608f",
+  "size": 2777521,
+  "sha256": "0037ece58aecc9f0e85e117ddba8166f795d07b7935f81099914907f2aabd162",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "কোনো নাম, লিংক বা নোট আর কাটা পড়ে না: লম্বা নাম নিজে থেকে পরের লাইনে যায়",
-      "একই ভিডিও অনেক প্ল্যাটফর্মে: নতুন ভাঁজ করা কার্ড, উপরে প্ল্যাটফর্মের রঙিন বাবল; ট্যাপ করলে অ্যানিমেশনে সব লিংক ছড়িয়ে খোলে",
-      "HD আর সময়ের ট্যাগ আরও ছোট করা যায়; সাইজ এখন এক জায়গায়, লিংক লিস্ট এডিটরের একদম উপরে, বদলালে সব জায়গায় বদলায়",
-      "Settings নতুন করে সাজানো: Security & privacy (সব লক এক জায়গায়), Appearance, Notes & links, আর সবার নিচে Backup & share",
-      "Backup পেজ নতুন অ্যানিমেটেড ডিজাইনে; এখান থেকেই অন্যের পাঠানো ফাইল (লক করা বা না) খোলা যায়",
-      "ফোল্ডার শেয়ার করলে ভেতরের ফোল্ডারসহ যায়, খুললে পাঠানো মানুষের অ্যাপের মতো একই কাঠামোয় আসে",
-      "Password recovery পেজও নতুন অ্যানিমেটেড ডিজাইনে",
-      "নতুন ফোল্ডার এখন + বাটনের ভেতরে ছোট করে; উপরের বড় আইকন সরানো হয়েছে",
-      "নোট এডিটরের নিচের টুলবার ভাঁজ হয়ে কোণার ছোট বাটনে থাকে; ট্যাপ করলে অ্যানিমেশনে খোলে, × দিলে আবার ভাঁজ হয়",
-      "Theme পেজ সহজ আর মিনিমাল: উপরে লাইভ প্রিভিউ, দুই ট্যাবে (Colors & background, Notes & text)"
+      "অ্যাপের ভেতরেই PDF, Word (.docx) আর PowerPoint (.pptx) পড়া যায়; নোটে ফাইলের কার্ড, ভাঁজ খুললে পেজের প্রিভিউ, ট্যাপ করলে ফুল স্ক্রিন",
+      "পড়ার তিন ধরন: স্ক্রল, এক পেজ করে, আর বইয়ের মতো পাতা ওল্টানো (আড়াআড়ি ধরলে দুই পেজ পাশাপাশি)",
+      "যেকোনো পেজে যাওয়া যায় নম্বর, স্লাইডার বা সব পেজের গ্রিড দিয়ে; পিঞ্চ আর ডাবল-ট্যাপে জুম; শেষ যেখানে পড়েছিলেন সেখান থেকেই খোলে, কার্ডে পড়ার অগ্রগতি দেখায়",
+      "পেজের ওপর হাতের লেখার কলম দিয়ে আঁকা আর হাইলাইট করা যায়, আঁকাসহ নতুন PDF বানানো যায়; বুকমার্ক, ডকুমেন্টে খোঁজা, সূচিপত্র, জোরে পড়ে শোনানো, রাতের আর সেপিয়া রঙ",
+      "পেজের একটা অংশ কেটে নোটে বসানো যায়; নোটে পেজের লিংক (যেমন Pharmacology · p.20), ট্যাপ করলে সেই পেজেই খোলে; নোট আর ডকুমেন্ট একসাথে দেখার split view",
+      "ফাইলের ⋮ মেনু: খোলা, নাম বদলানো, অন্য অ্যাপে খোলা (Word/PowerPoint), শেয়ার, ফোনে সেভ, তথ্য, মুছে ফেলা",
+      "ছবি: যেকোনো জায়গায় সরানো যায়, কোণা টেনে ছোট-বড় করা যায়, বাঁ/মাঝে/ডানে রাখা বা লেখা চারপাশে ঘোরানো যায়; ✎ দিয়ে আঁকা-হাইলাইট, আসল ছবি নষ্ট না করে",
+      "ক্যামেরা দিয়ে ডকুমেন্ট স্ক্যান: চার কোণা ঠিক করা, সাদা-কালো, কয়েক পেজ মিলিয়ে PDF",
+      "Notiva-র নিজের ব্রাউজার: ঠিকানা, পেছনে/সামনে, শেয়ার, লিংক কপি, Chrome-এ খোলা, Notiva-তে লিংক সেভ, ডাউনলোড সরাসরি Notiva-তে; Google লগইন Chrome ট্যাবে খোলে",
+      "Settings → লিংক কোথায় খুলবে: Notiva-র ব্রাউজার, Chrome ট্যাব, ডিফল্ট, নির্দিষ্ট ব্রাউজার বা প্রতিবার জিজ্ঞেস; অন্য অ্যাপ থেকে PDF/Word/PowerPoint শেয়ার করলে নোট হয়ে খোলে",
+      "বড় ফাইল নোটের বাইরে আলাদা রাখা হয় তাই অ্যাপ হালকা থাকে; ব্যাকআপে ফাইলসহ বা শুধু নোট বেছে নেওয়া যায়"
     ],
     "en": [
-      "No name, link or note is ever cut off: long names wrap to the next line",
-      "Same video on many platforms: a new folded card with colored platform bubbles; tap it and the links fan out with an animation",
-      "The HD and length tag can go even smaller; its size is now set in one place, at the top of the link list editor, and changes everywhere",
-      "Settings reorganized: Security & privacy (every lock in one place), Appearance, Notes & links, and Backup & share at the bottom",
-      "Backup page redesigned with animations; shared files (locked or not) open from here too",
-      "Sharing a folder includes the folders inside it, and it opens with the same structure as in the sender's app",
-      "Password recovery page redesigned with animations",
-      "New folder is now a small item under the + button; the big icon at the top is gone",
-      "The note editor's toolbar folds into a small corner button; tap to open it with an animation, × folds it again",
-      "Theme page is simple and minimal: a live preview on top and two tabs (Colors & background, Notes & text)"
+      "Read PDF, Word (.docx) and PowerPoint (.pptx) inside the app: a file card in the note, fold it open for a page preview, tap for full screen",
+      "Three ways to read: scroll, one page at a time, and a book with page turns (two pages side by side in landscape)",
+      "Go to any page by number, slider or a grid of all pages; pinch and double-tap zoom; reopens where you stopped, with reading progress on the card",
+      "Draw and highlight on pages with the handwriting pens and export a new PDF with your notes; bookmarks, search, contents, read aloud, night and sepia pages",
+      "Cut part of a page into the note; page links in notes (like Pharmacology · p.20) open that page; split view shows the note and the document together",
+      "File ⋮ menu: open, rename, open with (Word / PowerPoint), share, save to the phone, info, remove",
+      "Pictures: move them anywhere, drag a corner to resize, place left / center / right or wrap text around; ✎ draws and highlights without changing the original",
+      "Scan documents with the camera: set the four corners, black & white, several pages into one PDF",
+      "Notiva's own browser: address, back / forward, share, copy link, open in Chrome, save the link to Notiva, downloads go straight into Notiva; Google sign-in opens in a Chrome tab",
+      "Settings → Open links with: Notiva's browser, Chrome tab, default, a chosen browser or ask every time; PDF / Word / PowerPoint shared from other apps open as a note",
+      "Big files are kept outside the notes so the app stays light; backups can include the files or only the notes"
     ]
   }
 }
