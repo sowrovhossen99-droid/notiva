@@ -1,38 +1,28 @@
 {
-  "versionCode": 14,
-  "versionName": "2.5",
+  "versionCode": 15,
+  "versionName": "2.6",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 2777521,
-  "sha256": "0037ece58aecc9f0e85e117ddba8166f795d07b7935f81099914907f2aabd162",
+  "size": 2798001,
+  "sha256": "60de74c6e19ac4702d0a3b2301e4dbc6531092e833c41f48b888f6fdac8cfb74",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "অ্যাপের ভেতরেই PDF, Word (.docx) আর PowerPoint (.pptx) পড়া যায়; নোটে ফাইলের কার্ড, ভাঁজ খুললে পেজের প্রিভিউ, ট্যাপ করলে ফুল স্ক্রিন",
-      "পড়ার তিন ধরন: স্ক্রল, এক পেজ করে, আর বইয়ের মতো পাতা ওল্টানো (আড়াআড়ি ধরলে দুই পেজ পাশাপাশি)",
-      "যেকোনো পেজে যাওয়া যায় নম্বর, স্লাইডার বা সব পেজের গ্রিড দিয়ে; পিঞ্চ আর ডাবল-ট্যাপে জুম; শেষ যেখানে পড়েছিলেন সেখান থেকেই খোলে, কার্ডে পড়ার অগ্রগতি দেখায়",
-      "পেজের ওপর হাতের লেখার কলম দিয়ে আঁকা আর হাইলাইট করা যায়, আঁকাসহ নতুন PDF বানানো যায়; বুকমার্ক, ডকুমেন্টে খোঁজা, সূচিপত্র, জোরে পড়ে শোনানো, রাতের আর সেপিয়া রঙ",
-      "পেজের একটা অংশ কেটে নোটে বসানো যায়; নোটে পেজের লিংক (যেমন Pharmacology · p.20), ট্যাপ করলে সেই পেজেই খোলে; নোট আর ডকুমেন্ট একসাথে দেখার split view",
-      "ফাইলের ⋮ মেনু: খোলা, নাম বদলানো, অন্য অ্যাপে খোলা (Word/PowerPoint), শেয়ার, ফোনে সেভ, তথ্য, মুছে ফেলা",
-      "ছবি: যেকোনো জায়গায় সরানো যায়, কোণা টেনে ছোট-বড় করা যায়, বাঁ/মাঝে/ডানে রাখা বা লেখা চারপাশে ঘোরানো যায়; ✎ দিয়ে আঁকা-হাইলাইট, আসল ছবি নষ্ট না করে",
-      "ক্যামেরা দিয়ে ডকুমেন্ট স্ক্যান: চার কোণা ঠিক করা, সাদা-কালো, কয়েক পেজ মিলিয়ে PDF",
-      "Notiva-র নিজের ব্রাউজার: ঠিকানা, পেছনে/সামনে, শেয়ার, লিংক কপি, Chrome-এ খোলা, Notiva-তে লিংক সেভ, ডাউনলোড সরাসরি Notiva-তে; Google লগইন Chrome ট্যাবে খোলে",
-      "Settings → লিংক কোথায় খুলবে: Notiva-র ব্রাউজার, Chrome ট্যাব, ডিফল্ট, নির্দিষ্ট ব্রাউজার বা প্রতিবার জিজ্ঞেস; অন্য অ্যাপ থেকে PDF/Word/PowerPoint শেয়ার করলে নোট হয়ে খোলে",
-      "বড় ফাইল নোটের বাইরে আলাদা রাখা হয় তাই অ্যাপ হালকা থাকে; ব্যাকআপে ফাইলসহ বা শুধু নোট বেছে নেওয়া যায়"
+      "পূর্ণাঙ্গ ইনবিল্ট Notiva ব্রাউজার: মাল্টি-ট্যাব সুইচার, ইনকগনিটো (Private) ট্যাব, বুকমার্ক, সার্চযোগ্য হিস্টোরি (সিঙ্গেল/সব ডিলিট), ডাউনলোড লিস্ট, পেজে খোঁজা (Find in page), ডেস্কটপ সাইট, স্টার্ট পেজ (Speed Dial)",
+      "ভিডিও প্লেব্যাক আপগ্রেড: যেকোনো ওয়েবসাইটের ভিডিও ফুলস্ক্রিন, হাফস্ক্রিন, অটো-ল্যান্ডস্কেপ ও Picture-in-Picture (PiP) মোডে চলবে",
+      "বিল্ট-ইন অ্যাড ও পপআপ ব্লকার: বিজ্ঞাপন নেটওয়ার্ক, ট্র্যাকার, পপ-আন্ডার ও অ্যাড স্লট ব্লক করে দ্রুত পেজ লোড",
+      "Settings → Browser নতুন সেকশন: সরাসরি ব্রাউজার/Private ট্যাব খোলা, অ্যাড-ব্লক, পপআপ ব্লক, সার্চ ইঞ্জিন (Google, DuckDuckGo, Bing, Brave), ডেস্কটপ মোড, হিস্টোরি ও বুকমার্ক ম্যানেজমেন্ট",
+      "হোম স্ক্রিনের সাইড মেনু (Drawer) ও ⋮ মেনু থেকেও এক ট্যাপে Notiva Browser খোলা যাবে",
+      "ব্যাকআপ আপগ্রেড: এনক্রিপ্টেড .notiva ব্যাকআপে ব্রাউজার ডেটা (হিস্টোরি, বুকমার্ক ও সেটিংস) নেওয়ার আলাদা অপশন"
     ],
     "en": [
-      "Read PDF, Word (.docx) and PowerPoint (.pptx) inside the app: a file card in the note, fold it open for a page preview, tap for full screen",
-      "Three ways to read: scroll, one page at a time, and a book with page turns (two pages side by side in landscape)",
-      "Go to any page by number, slider or a grid of all pages; pinch and double-tap zoom; reopens where you stopped, with reading progress on the card",
-      "Draw and highlight on pages with the handwriting pens and export a new PDF with your notes; bookmarks, search, contents, read aloud, night and sepia pages",
-      "Cut part of a page into the note; page links in notes (like Pharmacology · p.20) open that page; split view shows the note and the document together",
-      "File ⋮ menu: open, rename, open with (Word / PowerPoint), share, save to the phone, info, remove",
-      "Pictures: move them anywhere, drag a corner to resize, place left / center / right or wrap text around; ✎ draws and highlights without changing the original",
-      "Scan documents with the camera: set the four corners, black & white, several pages into one PDF",
-      "Notiva's own browser: address, back / forward, share, copy link, open in Chrome, save the link to Notiva, downloads go straight into Notiva; Google sign-in opens in a Chrome tab",
-      "Settings → Open links with: Notiva's browser, Chrome tab, default, a chosen browser or ask every time; PDF / Word / PowerPoint shared from other apps open as a note",
-      "Big files are kept outside the notes so the app stays light; backups can include the files or only the notes"
+      "Full built-in Notiva Browser: multi-tab switcher, Incognito (Private) tabs, bookmarks, searchable history (delete single or all), downloads list, Find in page, Desktop site, and Start Page (Speed Dial)",
+      "Full video playback: fullscreen, half-screen, auto-landscape, and Picture-in-Picture (PiP) support on any site",
+      "Built-in Ad & pop-up blocker: fast O(1) domain blocker + cosmetic filter for ads, trackers and pop-unders",
+      "New Settings → Browser section: launch Browser or Private tab directly, configure ad block, pop-up block, search engine (Google, DuckDuckGo, Bing, Brave), desktop mode, history & bookmarks",
+      "Quick 1-tap Notiva Browser shortcut added to the Home drawer and ⋮ menu",
+      "Backup upgrade: optional 'Include browser data' toggle saves & restores history, bookmarks and browser settings in encrypted .notiva backups"
     ]
   }
 }
