@@ -1,14 +1,16 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.1",
+  "versionCode": 12,
+  "versionName": "1.9.2",
   "minCode": 0,
   "date": "2026-12-21",
   "size": 460695,
-  "sha256": "baf1065fd73906c8bbe0293c3e5a0a4e8e3cdcd4e42e9ab35a77cb7fa58871ca",
+  "sha256": "3ae7fe73898d2e9a6bcabfbcb2a50816754b143468925b644c17459dd98bc5eb",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
+      "বাগ ঠিক: একই ভিডিওর ৩টার বেশি লিংক হলে বাকিগুলো দেখা যেত না; এখন যত লিংকই হোক সব দেখায়, অনেক হলে নম্বরসহ সুন্দর তালিকায় উপর থেকে নিচে",
+      "HD আর সময়ের লেবেল ডিফল্টে আরও ছোট; Video details-এ Tag size দিয়ে একদম ছোট থেকে মাঝারি পর্যন্ত নিজের মতো করা যায়",
       "একই ভিডিও অন্য প্ল্যাটফর্মে: লিংকগুলো এক ক্যাপসুলে / চিহ্ন দিয়ে জোড়া দেখায় (YouTube / Facebook); এডিটে Video details থেকে চালু করা যায়",
       "কোয়ালিটি আর সময়ের লেবেল আরও ছোট, লিংকের বাম কোণায় ভাসমান, পুরো লেখা স্পষ্ট দেখা যায়",
       "লিংকে ভিডিওর কোয়ালিটি (4K, FHD, HD, SD, 360p, 240p বা নিজের লেখা) আর কত মিনিট, লিংকের কোণায় ছোট করে দেখায়",
@@ -18,6 +20,8 @@
       "লিংক লিস্টের উপরের বাটন কমিয়ে সহজ করা হয়েছে (Share, Copy all, Open all ⋯ মেনুতে)"
     ],
     "en": [
+      "Fix: with more than 3 links of the same video the rest were hidden; now every link shows, and many are shown as a neat numbered list",
+      "The HD and length tag is smaller by default; Tag size in Video details goes from tiny to medium",
       "Same video on another platform: the links show joined in one capsule with a slash (YouTube / Facebook); turn it on in Video details while editing",
       "The quality and length tag is smaller, floats on the link's top-left corner, and is fully readable",
       "Links can show a video's quality (4K, FHD, HD, SD, 360p, 240p or your own) and length, small on the link's corner",
