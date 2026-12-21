@@ -1,30 +1,26 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "minCode": 0,
   "date": "2026-12-21",
-  "size": 452435,
-  "sha256": "938a7ece09b01293c857dbbe83bb93f9c769a210ea4713cd5be1c1059085be20",
+  "size": 460695,
+  "sha256": "b3f2ce797965c34df00fe08f4aeb720b669040b583f61d445e709d1e005d0810",
   "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
   "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
   "notes": {
     "bn": [
-      "লিংক লিস্টে লিংকের নাম নিজে থেকে আসে: facebook.com → Facebook, youtube → YouTube; চাইলে নাম বদলানো যায়",
-      "ভয়েস নোট: নিজের ভয়েস রেকর্ড (পজ/আবার শুরু), লাইভ ওয়েভ; একই নোটে লেখা ও অন্য সব ফিচার",
-      "অন্য জায়গা থেকে অডিও আনা যায়, অন্য অ্যাপ থেকে Notiva-তে শেয়ার করা যায়",
-      "প্লেয়ার: চালানো, পজ, আবার চালানো, টেনে আগে-পিছে যাওয়া, ১০ সেকেন্ড আগে/পিছে, গতি বদলানো; নাম বদলানো, শেয়ার, ডিলিট",
-      "ড্রয়ারে আলাদা Voice notes সেকশন",
-      "ফোল্ডারের ভিতরে ফোল্ডার, যত লেভেল চান; পাথ বার, 'ভিতরে নতুন ফোল্ডার', 'অন্য ফোল্ডারে সরান'",
-      "আরও মসৃণ ও দ্রুত: প্রিমিয়াম ডিজাইন, অ্যানিমেশন, বাগ ঠিক করা হয়েছে"
+      "লিংকে ভিডিওর কোয়ালিটি (4K, FHD, HD, SD, 360p, 240p বা নিজের লেখা) আর কত মিনিট, লিংকের কোণায় ছোট করে দেখায়",
+      "প্রতিটি নামের পাশে ছোট এডিট বাটন: পুরো লিস্ট না খুলে শুধু ওই নামটি এডিট করা যায়",
+      "Move মেনু নতুন ডিজাইনে: আইকন আর এক লাইনে কী হবে লেখা",
+      "ফন্ট: ফোনের ফন্ট, জনপ্রিয় ফন্ট (একবার ডাউনলোড করলে অফলাইনে চলে), বাংলা ফন্ট, নিজের ফন্ট ফাইল, সংখ্যার জন্য আলাদা ফন্ট",
+      "লিংক লিস্টের উপরের বাটন কমিয়ে সহজ করা হয়েছে (Share, Copy all, Open all ⋯ মেনুতে)"
     ],
     "en": [
-      "Link lists name links by themselves: facebook.com becomes Facebook, youtube becomes YouTube, and you can change the name",
-      "Voice notes: record your voice (pause and resume) with a live wave, plus text and every other note feature in the same note",
-      "Add audio from your phone, or share audio from another app into Notiva",
-      "Player: play, pause, resume, drag to seek, skip 10 seconds, change speed; rename, share or delete a recording",
-      "A Voice notes section in the menu",
-      "Folders inside folders, as many levels as you like, with a path bar, New folder inside, and Move to another folder",
-      "Smoother and faster: premium design, animations and bug fixes"
+      "Links can show a video's quality (4K, FHD, HD, SD, 360p, 240p or your own) and length, small on the link's corner",
+      "A small edit button on each name: edit just that name without opening the whole list",
+      "Move menus redesigned: an icon and one line on what each choice does",
+      "Fonts: the phone's fonts, popular fonts (download once, then offline), Bangla fonts, your own font file, and a separate font for numbers",
+      "Simpler link list header: Share, Copy all and Open all are in the ⋯ menu"
     ]
   }
 }
