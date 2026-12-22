@@ -1,26 +1,26 @@
 {
     "minCode":  0,
-    "size":  17736384,
+    "size":  17748672,
     "apk":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
     "page":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
-    "date":  "2026-12-22",
-    "sha256":  "b4b6dd580738205b778d9ce9780245a376ef68508942e185763d9435cbdfa716",
-    "versionName":  "3.8",
-    "versionCode":  27,
+    "date":  "2026-12-23",
+    "sha256":  "2d9e8cc35626c2ef5deadf5135116dac48219184ed4d26c6b725638f6eee0e25",
+    "versionName":  "3.9",
+    "versionCode":  28,
     "notes":  {
                   "bn":  [
-                             "সব বটম পপআপে স্মুথ Swipe-Down ডিসমিস: এখন যেকোনো বটম শিট/মেনুর উপরের হ্যান্ডেলে আঙুল দিয়ে নিচে টানলেই (swipe down) ব্যাক বাটন ছাড়াই স্মুথ অ্যানিমেশনে বন্ধ হবে",
-                             "টপ-রাইট Tor/VPN স্ট্যাটাস ব্যাজ ও মাল্টি-ইঞ্জিন সার্চ সুইচার: অ্যাড্রেস বারের ডান কোনায় গ্লোয়িং Tor/VPN বাটন এবং নিচে ৮টি সার্চ ইঞ্জিন বার (Google, ChatGPT, DuckDuckGo, Yandex, Bing, Perplexity, YouTube, Brave) — ১ ট্যাপেই একই সার্চ অন্য ইঞ্জিনে খোলা যাবে",
-                             "১০০% লাইট/ডার্ক থিম সিঙ্ক + ভিজ্যুয়াল থিম ও ওয়ালপেপার স্টুডিও: লাইট মোডে ওয়েবসাইট আর কালো হবে না; ৮টি বড় প্রিভিউ থিম কার্ড (Sunset Blaze, Rose Quartz সহ), ৬টি হোমপেজ গ্রেডিয়েন্ট এবং গ্যালারি থেকে নিজস্ব হোমপেজ ওয়ালপেপার সেট করার অপশন",
-                             "জিরো-ফ্লিকার সিকিউরিটি টিয়ার্স: Light / Moderate / Maximum সুইচ করার সময় স্ক্রিন আর কাঁপবে না (in-place স্মুথ অ্যানিমেশন)",
-                             "প্রো ২-ট্যাব Downloads & Files হাব + অর্গানাইজড সেটিংস: Downloads ও Files ট্যাব, ৮-ক্যাটাগরি ফাইল গ্রিড (Music, Video, Photo, Apps, Archive, Docs, Webpage, Others), আসল ফোন স্টোরেজ বার, নিরাপদ ক্যাশ ক্লিনার, Blob ডাউনলোড সাপোর্ট, Swipe Forward/Backward, Reopen Tabs ও Screen Brightness"
+                             "টেক্সট কপি/কাট/পেস্ট ১০০% ফিক্স + অপ্রয়োজনীয় জুম লক: এখন যেকোনো ওয়েবসাইটের টেক্সট চেপে ধরে সহজেই সিলেক্ট, কপি, কাট ও পেস্ট করা যাবে; পাশাপাশি কোথাও আর অপ্রয়োজনীয় জুম ইন/আউট হবে না",
+                             "স্মার্ট ভিডিও হোল্ড-টু-প্রিভিউ ফিক্স: ভিডিও বা ভিডিও থাম্বনেইলে ১-২ সেকেন্ড চেপে ধরে রাখলে আর ইমেজ ডাউনলোড পপআপ আসবে না — সরাসরি ফ্লোটিং কর্নার ভিডিও প্রিভিউ চালু হবে",
+                             "নেক্সট-জেন Themes & Wallpapers স্টুডিও: লাইভ হোমপেজ প্রিভিউ কার্ড, ৩-কলাম Featured HD ওয়ালপেপার গ্যালারি (অনলাইন থেকে নতুন HD ওয়ালপেপার ডাউনলোডসহ), ফোন গ্যালারি, ভাইব্রেন্ট কালার ও কাস্টম কালার গ্রেডিয়েন্ট মেকার (Custom Gradient Maker)",
+                             "স্মুথ Sun↔Moon ডার্ক/লাইট অ্যানিমেশন ও ওয়েবসাইট থিম সিঙ্ক: ফোন ডার্ক মোডে থাকলেও ব্রাউজার থেকে লাইট মোড দিলে Google ও সার্চ ইঞ্জিনগুলো একদম সাদা লাইট মোডে চলে আসবে, আর ডার্ক মোড দিলে ডার্ক মোডে — সাথে স্মুথ অ্যানিমেটেড ট্রানজিশন",
+                             "রিয়েল ফাইল ডাউনলোড (.bin ফিক্স), APK সরাসরি ইনস্টল ও Tor নোটিফিকেশন Turn Off বাটন: এখন ডাউনলোড আর .bin হবে না (সার্ভার ফাইলনেম + ম্যাজিক বাইট ডিটেকশন), ডাউনলোড করা APK সরাসরি ইনস্টল ও ভিডিও প্লে হবে, পরিষ্কার কালার-কোডেড আইকন থাকবে এবং Tor নোটিফিকেশন থেকেই ১ ক্লিকে Tor বন্ধ করা যাবে"
                          ],
                   "en":  [
-                             "Smooth Swipe-Down to Dismiss on Every Bottom Sheet: drag the top pill handle downward on any menu or sheet to dismiss smoothly without pressing Back",
-                             "Top-Right Glowing Tor/VPN Status Badge \u0026 8-Engine Instant Search Switcher: 1-tap glowing TOR/VPN button beside the address bar + bottom search bar \u0026 visual 8-engine picker (Google, ChatGPT, DuckDuckGo, Yandex, Bing, Perplexity, YouTube, Brave)",
-                             "100% Light/Dark Webpage Theme Sync + Visual Theme \u0026 Wallpaper Studio: Light mode browser now keeps webpages in Light mode too; 8 large visual preview theme cards (including Sunset Blaze \u0026 Rose Quartz), 6 homepage gradients \u0026 custom gallery wallpaper picker",
-                             "Zero-Flicker Security Tiers: switching between Light / Moderate / Maximum smoothly animates all 9 switches in-place with zero screen jitter",
-                             "Pro 2-Tab Downloads \u0026 Files Hub + Organized Browsing Settings: Downloads \u0026 Files tabs with 8 file categories, real Phone Storage bar (StatFs), Safe Cache Cleaner, blob download hook, Swipe Forward/Backward, Reopen Tabs on Startup \u0026 Screen Brightness"
+                             "Restored Native Text Copy/Cut/Paste \u0026 Disabled Accidental Zoom: long-pressing text now brings up native selection handles (Copy, Cut, Paste, Select All) while pinch/double-tap zoom distortion is completely locked off",
+                             "Smart Hold-to-Preview Video Fix: holding 1-2s on videos or video thumbnails launches the floating corner video preview cleanly without being hijacked by the Image popup",
+                             "Next-Gen Themes \u0026 Wallpapers Studio: live interactive homepage preview card, 3-column Featured HD Wallpapers Gallery with downloadable Online HD wallpapers, phone Gallery picker, vibrant colours \u0026 interactive Custom Gradient Maker",
+                             "Smooth Sun-to-Moon Theme Transition \u0026 True Website Dark/Light Sync: Google \u0026 search engines now obey Notiva Browser Light/Dark mode even when the phone system is in Dark mode, with a smooth animated transition",
+                             "Real File Downloads (No More .bin!), Direct APK Installer \u0026 Persistent Tor Turn Off Notification: real Content-Disposition + magic-byte sniffing fixes .apk/.mp4/.pdf downloads, clean color-coded file icons, direct Android Package Installer launch, and 1-tap Turn Off Tor right from the persistent notification"
                          ]
               }
 }
