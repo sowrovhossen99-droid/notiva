@@ -1,26 +1,24 @@
 {
     "minCode":  0,
-    "size":  17748672,
+    "size":  17765056,
     "apk":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
     "page":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
     "date":  "2026-12-23",
-    "sha256":  "2d9e8cc35626c2ef5deadf5135116dac48219184ed4d26c6b725638f6eee0e25",
-    "versionName":  "3.9",
-    "versionCode":  28,
+    "sha256":  "c5fce20377173eda0e640a18d103b610e6be15e8c91f7a29f93d59ea13efc7df",
+    "versionName":  "4.0",
+    "versionCode":  29,
     "notes":  {
                   "bn":  [
-                             "টেক্সট কপি/কাট/পেস্ট ১০০% ফিক্স + অপ্রয়োজনীয় জুম লক: এখন যেকোনো ওয়েবসাইটের টেক্সট চেপে ধরে সহজেই সিলেক্ট, কপি, কাট ও পেস্ট করা যাবে; পাশাপাশি কোথাও আর অপ্রয়োজনীয় জুম ইন/আউট হবে না",
-                             "স্মার্ট ভিডিও হোল্ড-টু-প্রিভিউ ফিক্স: ভিডিও বা ভিডিও থাম্বনেইলে ১-২ সেকেন্ড চেপে ধরে রাখলে আর ইমেজ ডাউনলোড পপআপ আসবে না — সরাসরি ফ্লোটিং কর্নার ভিডিও প্রিভিউ চালু হবে",
-                             "নেক্সট-জেন Themes & Wallpapers স্টুডিও: লাইভ হোমপেজ প্রিভিউ কার্ড, ৩-কলাম Featured HD ওয়ালপেপার গ্যালারি (অনলাইন থেকে নতুন HD ওয়ালপেপার ডাউনলোডসহ), ফোন গ্যালারি, ভাইব্রেন্ট কালার ও কাস্টম কালার গ্রেডিয়েন্ট মেকার (Custom Gradient Maker)",
-                             "স্মুথ Sun↔Moon ডার্ক/লাইট অ্যানিমেশন ও ওয়েবসাইট থিম সিঙ্ক: ফোন ডার্ক মোডে থাকলেও ব্রাউজার থেকে লাইট মোড দিলে Google ও সার্চ ইঞ্জিনগুলো একদম সাদা লাইট মোডে চলে আসবে, আর ডার্ক মোড দিলে ডার্ক মোডে — সাথে স্মুথ অ্যানিমেটেড ট্রানজিশন",
-                             "রিয়েল ফাইল ডাউনলোড (.bin ফিক্স), APK সরাসরি ইনস্টল ও Tor নোটিফিকেশন Turn Off বাটন: এখন ডাউনলোড আর .bin হবে না (সার্ভার ফাইলনেম + ম্যাজিক বাইট ডিটেকশন), ডাউনলোড করা APK সরাসরি ইনস্টল ও ভিডিও প্লে হবে, পরিষ্কার কালার-কোডেড আইকন থাকবে এবং Tor নোটিফিকেশন থেকেই ১ ক্লিকে Tor বন্ধ করা যাবে"
+                             "২-স্টেজ থাম্বনেইল হোল্ড (প্রিভিউ + কপি একসাথে!): ফ্লোটিং প্রিভিউ অন রেখেই ভিডিও থাম্বনেইলে ১–২ সেকেন্ড ধরলে ফ্লোটিং ভিডিও প্রিভিউ চালু হবে; আর ৪–৫ সেকেন্ড ধরে রাখলেই টাইটেল/লিংক/থাম্বনেইল কপি মেনু চলে আসবে (ভিডিও না থাকলে ফ্লোটিং খুলবে না) — প্রিভিউ বক্সেও ১-ট্যাপ কপি বাটন যোগ করা হয়েছে",
+                             "কনফিগারেবল ভিডিও প্রিভিউ ডিউরেশন + স্মার্ট ফুল-ভিডিও হাইলাইট ট্যুর: সেটিংস থেকে এখন প্রিভিউ সময় 15s / 30s / 45s / 60s / 90s / Full Video (∞) সেট করা যাবে; আর Smart Full-Video Highlight Tour চালু থাকলে পুরো ভিডিওর ৬টি অধ্যায় (8% থেকে 88% পর্যন্ত) প্রিভিউয়ের মধ্যেই অটো দেখাবে যাতে পুরো ভিডিওতে কী আছে বোঝা যায়",
+                             "আসল মাল্টি-কালার ব্র্যান্ড লোগোসহ ২-লেয়ার Search & AI Hub: Google, DuckDuckGo, YouTube, Bing, Yandex, Brave, Wikipedia, Yahoo (Search লেয়ার) এবং ChatGPT, Perplexity, Gemini, Claude, Copilot, Grok (AI লেয়ার) — নিজস্ব আসল লোগোসহ দুটি সম্পূর্ণ আলাদা কার্ডে সাজানো",
+                             "২-ধাপে নিরাপদ অ্যাড/রিমুভ ও কাস্টম ইঞ্জিন ম্যানেজার: যেকোনো Search বা AI ইঞ্জিন অ্যাড/রিমুভ বা নিজস্ব কাস্টম ইঞ্জিন যোগ করতে প্রতিবার ২য় ধাপের কনফার্মেশন চাবে যাতে এক্সিডেন্টাল ট্যাপে কিছু মুছে না যায়"
                          ],
                   "en":  [
-                             "Restored Native Text Copy/Cut/Paste \u0026 Disabled Accidental Zoom: long-pressing text now brings up native selection handles (Copy, Cut, Paste, Select All) while pinch/double-tap zoom distortion is completely locked off",
-                             "Smart Hold-to-Preview Video Fix: holding 1-2s on videos or video thumbnails launches the floating corner video preview cleanly without being hijacked by the Image popup",
-                             "Next-Gen Themes \u0026 Wallpapers Studio: live interactive homepage preview card, 3-column Featured HD Wallpapers Gallery with downloadable Online HD wallpapers, phone Gallery picker, vibrant colours \u0026 interactive Custom Gradient Maker",
-                             "Smooth Sun-to-Moon Theme Transition \u0026 True Website Dark/Light Sync: Google \u0026 search engines now obey Notiva Browser Light/Dark mode even when the phone system is in Dark mode, with a smooth animated transition",
-                             "Real File Downloads (No More .bin!), Direct APK Installer \u0026 Persistent Tor Turn Off Notification: real Content-Disposition + magic-byte sniffing fixes .apk/.mp4/.pdf downloads, clean color-coded file icons, direct Android Package Installer launch, and 1-tap Turn Off Tor right from the persistent notification"
+                             "Two-Stage Thumbnail Hold (Preview + Copy Together): with Floating Preview ON, holding 1-2s on a video thumbnail opens the floating preview, and keeping hold for 4-5s opens the Copy Title / Link / Thumbnail menu (non-video thumbnails never trigger floating preview) + 1-tap Copy icon right on the mini-player",
+                             "Configurable Preview Duration \u0026 Smart Full-Video Highlight Tour: customize corner preview length in Settings (15s / 30s / 45s / 60s / 90s / Full Video) + Smart Highlight Tour automatically cycles through 6 chapters across the entire video timeline so you see everything inside",
+                             "2-Layer Search \u0026 AI Hub with Authentic Multi-Color Brand Logos: cleanly separated Search Engines (Google, DuckDuckGo, YouTube, Bing, Yandex, Brave, Wikipedia, Yahoo) and AI Assistants (ChatGPT, Perplexity, Gemini, Claude, Copilot, Grok) with crisp custom vector brand logos",
+                             "2-Step Accidental-Tap-Proof Engine Manager: add, hide, or create custom Search/AI engines with mandatory 2nd-layer confirmation so accidental taps never change your setup"
                          ]
               }
 }
