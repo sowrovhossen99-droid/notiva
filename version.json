@@ -1,24 +1,28 @@
 {
     "minCode":  0,
-    "size":  17765056,
+    "size":  17806016,
     "apk":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
     "page":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
     "date":  "2026-12-23",
-    "sha256":  "c5fce20377173eda0e640a18d103b610e6be15e8c91f7a29f93d59ea13efc7df",
-    "versionName":  "4.0",
-    "versionCode":  29,
+    "sha256":  "658686e2c79f604f8fc4e9dedfe24c702ad0706bef3f6092a4502e928c015cd6",
+    "versionName":  "4.1",
+    "versionCode":  30,
     "notes":  {
                   "bn":  [
-                             "২-স্টেজ থাম্বনেইল হোল্ড (প্রিভিউ + কপি একসাথে!): ফ্লোটিং প্রিভিউ অন রেখেই ভিডিও থাম্বনেইলে ১–২ সেকেন্ড ধরলে ফ্লোটিং ভিডিও প্রিভিউ চালু হবে; আর ৪–৫ সেকেন্ড ধরে রাখলেই টাইটেল/লিংক/থাম্বনেইল কপি মেনু চলে আসবে (ভিডিও না থাকলে ফ্লোটিং খুলবে না) — প্রিভিউ বক্সেও ১-ট্যাপ কপি বাটন যোগ করা হয়েছে",
-                             "কনফিগারেবল ভিডিও প্রিভিউ ডিউরেশন + স্মার্ট ফুল-ভিডিও হাইলাইট ট্যুর: সেটিংস থেকে এখন প্রিভিউ সময় 15s / 30s / 45s / 60s / 90s / Full Video (∞) সেট করা যাবে; আর Smart Full-Video Highlight Tour চালু থাকলে পুরো ভিডিওর ৬টি অধ্যায় (8% থেকে 88% পর্যন্ত) প্রিভিউয়ের মধ্যেই অটো দেখাবে যাতে পুরো ভিডিওতে কী আছে বোঝা যায়",
-                             "আসল মাল্টি-কালার ব্র্যান্ড লোগোসহ ২-লেয়ার Search & AI Hub: Google, DuckDuckGo, YouTube, Bing, Yandex, Brave, Wikipedia, Yahoo (Search লেয়ার) এবং ChatGPT, Perplexity, Gemini, Claude, Copilot, Grok (AI লেয়ার) — নিজস্ব আসল লোগোসহ দুটি সম্পূর্ণ আলাদা কার্ডে সাজানো",
-                             "২-ধাপে নিরাপদ অ্যাড/রিমুভ ও কাস্টম ইঞ্জিন ম্যানেজার: যেকোনো Search বা AI ইঞ্জিন অ্যাড/রিমুভ বা নিজস্ব কাস্টম ইঞ্জিন যোগ করতে প্রতিবার ২য় ধাপের কনফার্মেশন চাবে যাতে এক্সিডেন্টাল ট্যাপে কিছু মুছে না যায়"
+                             "হাই-স্পিড ব্রাউজার ও ফাস্ট Tor ইঞ্জিন অপ্টিমাইজেশন: অ্যাড-ব্লকার ট্র্যাকার কাউন্টার ও হিস্টরি রাইট এখন সম্পূর্ণ ব্যাকগ্রাউন্ডে (জিরো-ল্যাগ), WebView হাই-প্রায়োরিটি ও অফস্ক্রিন প্রি-রাস্টার চালু, স্ট্যাটিক অ্যাসেট ফাস্ট-বাইপাস, আর Tor ইঞ্জিনে OptimisticData + Adaptive CircuitBuildTimeout + ৩টি প্যারালাল এন্ট্রি গার্ড + প্রি-বিল্ট HTTPS সার্কিট যোগ করা হয়েছে যাতে ব্রাউজার ও Tor দুটোই অনেক ফাস্ট চলে",
+                             "ফিউচারিস্টিক Animated Tabs & Incognito Studio: Samsung ও UC ব্রাউজার স্টাইলে ফ্লোটিং ব্লার ক্যাপসুল ডক (Recent Closed Tabs রিস্টোর | গোল গ্লোয়িং + New Tab | Incognito সুইচ), লাইভ প্রিভিউ কার্ড, সোয়াইপ-টু-ক্লোজ, আর Incognito চালু থাকলে বটম বারে শুধু গ্লোয়িং ভায়োলেট Incognito আইকন (মাল্টি-ট্যাবে অ্যানিমেটেড স্ট্যাকড আইকন)",
+                             "৪×৪ গ্রেডিয়েন্ট ফিল্ড অ্যানিমেটেড কমান্ড ডেক + Pro Player শর্টকাট: মেনুর একদম শুরুতেই ১-ট্যাপ Pro Player ON/OFF শর্টকাট (ডিফল্ট ON), প্রতিটি অ্যাক্টিভ ফিচার ভাইব্র্যান্ট গ্রেডিয়েন্ট ফিল্ড আইকন ও স্প্রিং অ্যানিমেশনসহ সাজানো",
+                             "১০০% রিয়েল Desktop Site (PC View) ফিক্সড: Desktop অন করলে Windows Chrome UA + Sec-CH-UA-Mobile হেডার + m. থেকে www. অটো-রিডাইরেক্ট + 1280px PC ভিউপোর্টে আসল কম্পিউটার ভার্সন লোড হবে (ডেস্কটপ মোডে পিঞ্চ-জুম সাপোর্টসহ)",
+                             "ফ্ল্যাগশিপ Wallpaper Studio + Visual Browser Themes + Custom Theme Maker: Fluid Mesh ও আনলিমিটেড অনলাইন HD ওয়ালপেপার, ফুল-স্ক্রিন লাইভ প্রিভিউ, ফিউচারিস্টিক থিম প্রিভিউ, আর নিজস্ব ২-কালার গ্রেডিয়েন্ট থিম তৈরির সুবিধা",
+                             "ইমারসিভ ফুল-ব্লিড হোমপেজ, গ্লাইড-আপ সার্চ অ্যানিমেশন, গোল Tor আইকন ও পুল-টু-রিফ্রেশ: হোমপেজ সার্চ বার অ্যানিমেটেড হয়ে উপরে চলে যাবে, বাম কর্নারে [G ▾] সার্চ ইঞ্জিন সুইচার, সোয়াইপ-টু-রিমুভ রিসেন্ট সাইট, উপর থেকে টেনে রিফ্রেশ (Pull-to-Refresh) ও নতুন অরবিটাল রিফ্রেশ আইকন"
                          ],
                   "en":  [
-                             "Two-Stage Thumbnail Hold (Preview + Copy Together): with Floating Preview ON, holding 1-2s on a video thumbnail opens the floating preview, and keeping hold for 4-5s opens the Copy Title / Link / Thumbnail menu (non-video thumbnails never trigger floating preview) + 1-tap Copy icon right on the mini-player",
-                             "Configurable Preview Duration \u0026 Smart Full-Video Highlight Tour: customize corner preview length in Settings (15s / 30s / 45s / 60s / 90s / Full Video) + Smart Highlight Tour automatically cycles through 6 chapters across the entire video timeline so you see everything inside",
-                             "2-Layer Search \u0026 AI Hub with Authentic Multi-Color Brand Logos: cleanly separated Search Engines (Google, DuckDuckGo, YouTube, Bing, Yandex, Brave, Wikipedia, Yahoo) and AI Assistants (ChatGPT, Perplexity, Gemini, Claude, Copilot, Grok) with crisp custom vector brand logos",
-                             "2-Step Accidental-Tap-Proof Engine Manager: add, hide, or create custom Search/AI engines with mandatory 2nd-layer confirmation so accidental taps never change your setup"
+                             "High-Speed Browser \u0026 Fast Tor Engine Tuning: zero-stall async history \u0026 batched tracker counter, WebView IMPORTANT renderer priority + offscreen pre-raster, O(1) static-asset fast path, and Tor OptimisticData + Adaptive CBT + 3 Entry Guards + pre-built warm HTTPS circuits for dramatically faster browsing",
+                             "Futuristic Animated Tabs \u0026 Incognito Studio: floating frosted-glass capsule dock (Recent Closed Tabs restore | glowing + New Tab orb | Incognito Vault switch), live preview cards with swipe-to-close, glowing Stealth Orb in bottom bar during Incognito (no count) and animated stacked multi-tab icon in normal mode",
+                             "4x4 Gradient-Filled Animated Command Deck + Pro Player Shortcut: 1-tap Pro Player ON/OFF shortcut (default ON) right at the top of the menu, vibrant gradient-filled active squircles, modern duotone icons, and spring animations on tap/toggle",
+                             "100% Real Desktop Site (PC View): modern Windows Chrome UA + Sec-CH-UA-Mobile headers + automatic m. to www. rewrite + 1280px desktop viewport with desktop pinch-zoom",
+                             "Flagship Wallpaper Studio, Visual Browser Themes \u0026 Custom Theme Maker: Fluid Mesh + curated/live HD wallpapers, full-screen live preview, visual theme cards, and custom 2-color gradient theme creator",
+                             "Immersive Full-Bleed Homepage, Glide-Up Search Morph, Compact Circular Tor Orb \u0026 Pull-to-Refresh: seamless morph-to-top search bar with [G] engine picker, swipe-to-remove blurred recent list, dual-arc orbital refresh icon, and pull-down-to-refresh gesture"
                          ]
               }
 }
