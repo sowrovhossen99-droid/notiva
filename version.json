@@ -1,26 +1,26 @@
 {
     "minCode":  0,
-    "size":  17720000,
+    "size":  17736384,
     "apk":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
     "page":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
     "date":  "2026-12-22",
-    "sha256":  "af373ad04b18c908ce8815932c2f4b5f9c26e3e106ecb706d7be98cf05b48660",
-    "versionName":  "3.7",
-    "versionCode":  26,
+    "sha256":  "b4b6dd580738205b778d9ce9780245a376ef68508942e185763d9435cbdfa716",
+    "versionName":  "3.8",
+    "versionCode":  27,
     "notes":  {
                   "bn":  [
-                             "Tor কান্ট্রি পিনিং ও কানেকশন ১০০% ফিক্স: অফিসিয়াল Tor GeoIP ডেটাবেজ বান্ডল করা হয়েছে — এখন Germany, US, UK, Netherlands ইত্যাদি যেকোনো দেশ সিলেক্ট করলেই মাত্র ৩-৫ সেকেন্ডে ১০০% কানেক্ট হয়ে আসল ওই দেশের Tor IP পাওয়া যাবে (আর ০%/৫০%-এ আটকাবে না বা ডিসকানেক্ট হবে না)",
-                             "ফিউচারিস্টিক গ্লাস UI ও ব্রাউজার থিম: লাইভ ব্যাকড্রপ ব্লার, ৬টি ব্রাউজার থিম (Obsidian, Aurora Violet, Cyber Ocean, Emerald Matrix, Daylight Pearl, Auto) এবং নতুন অ্যানিমেটেড স্লাইডিং সুইচ",
-                             "মাল্টি-ফরম্যাট ট্যাব সুইচার (Grid / List / 3D Stack) + ট্যাব সার্চ: এখন নিজের পছন্দমতো গ্রিড, লিস্ট বা ৩ডি স্ট্যাক ফরম্যাটে ওপেন ট্যাবগুলো দেখা যাবে",
-                             "প্রো সিকিউরিটি ও প্রাইভেসি ড্যাশবোর্ড: Light / Moderate / Maximum প্রোটেকশন লেভেল, দৈনিক ব্লকড ট্র্যাকার কাউন্টার, ব্যাকওয়ার্ড রিডাইরেক্ট ব্লক, ম্যালিশিয়াস সাইট ওয়ার্নিং, অটো-ডাউনলোড ব্লক, HTTPS-Only ও এক্সটার্নাল অ্যাপ ব্লক",
-                             "প্রো লাইভ ডাউনলোড ম্যানেজার ও নতুন টুলস: লাইভ MB/s স্পিডসহ ফ্লোটিং ডাউনলোড পপআপ, প্রোটেক্টেড স্টোরেজ লোকেশন (Download/Notiva ও Notiva Safe Vault), ভুলবশত ডিলিট সুরক্ষা, অফলাইন Saved Pages, Text Size (75%-150%), Print/Save as PDF এবং ১-ট্যাপ Translate"
+                             "সব বটম পপআপে স্মুথ Swipe-Down ডিসমিস: এখন যেকোনো বটম শিট/মেনুর উপরের হ্যান্ডেলে আঙুল দিয়ে নিচে টানলেই (swipe down) ব্যাক বাটন ছাড়াই স্মুথ অ্যানিমেশনে বন্ধ হবে",
+                             "টপ-রাইট Tor/VPN স্ট্যাটাস ব্যাজ ও মাল্টি-ইঞ্জিন সার্চ সুইচার: অ্যাড্রেস বারের ডান কোনায় গ্লোয়িং Tor/VPN বাটন এবং নিচে ৮টি সার্চ ইঞ্জিন বার (Google, ChatGPT, DuckDuckGo, Yandex, Bing, Perplexity, YouTube, Brave) — ১ ট্যাপেই একই সার্চ অন্য ইঞ্জিনে খোলা যাবে",
+                             "১০০% লাইট/ডার্ক থিম সিঙ্ক + ভিজ্যুয়াল থিম ও ওয়ালপেপার স্টুডিও: লাইট মোডে ওয়েবসাইট আর কালো হবে না; ৮টি বড় প্রিভিউ থিম কার্ড (Sunset Blaze, Rose Quartz সহ), ৬টি হোমপেজ গ্রেডিয়েন্ট এবং গ্যালারি থেকে নিজস্ব হোমপেজ ওয়ালপেপার সেট করার অপশন",
+                             "জিরো-ফ্লিকার সিকিউরিটি টিয়ার্স: Light / Moderate / Maximum সুইচ করার সময় স্ক্রিন আর কাঁপবে না (in-place স্মুথ অ্যানিমেশন)",
+                             "প্রো ২-ট্যাব Downloads & Files হাব + অর্গানাইজড সেটিংস: Downloads ও Files ট্যাব, ৮-ক্যাটাগরি ফাইল গ্রিড (Music, Video, Photo, Apps, Archive, Docs, Webpage, Others), আসল ফোন স্টোরেজ বার, নিরাপদ ক্যাশ ক্লিনার, Blob ডাউনলোড সাপোর্ট, Swipe Forward/Backward, Reopen Tabs ও Screen Brightness"
                          ],
                   "en":  [
-                             "100% Fixed Tor Country Pinning \u0026 Fast Connection: bundled official Tor GeoIP database (geoip.gz) + keepalive tuning — selecting Germany, US, UK, Netherlands etc. now bootstraps to 100% in ~3-5s with a verified country Exit IP",
-                             "Futuristic Glass UI, Live Backdrop Blur \u0026 6 Browser Themes: frosted glass Command Deck menu with Android 12+ RenderEffect blur, 6 themes (Obsidian, Aurora Violet, Cyber Ocean, Emerald Matrix, Daylight Pearl, Auto) and sleek animated sliding switches",
-                             "Multi-Format Tab Switcher (Grid / List / 3D Stack) + Live Tab Search: switch between visual 2-column Grid cards, compact List rows, or overlapping 3D Stack cards",
-                             "Pro Security \u0026 Privacy Dashboard: Light / Moderate / Maximum protection tiers, daily blocked trackers counter, backward redirection blocker, malicious site warnings, automatic download protection, external app blocker \u0026 HTTPS-Only upgrade",
-                             "Pro Live Download Manager \u0026 New Browser Tools: floating download popup with live MB/s speed \u0026 exact save paths (Download/Notiva \u0026 Notiva Safe Vault), accidental-delete confirmation, Offline Saved Pages, Text Size (75%-150%), Print/Save as PDF \u0026 1-tap Page Translate"
+                             "Smooth Swipe-Down to Dismiss on Every Bottom Sheet: drag the top pill handle downward on any menu or sheet to dismiss smoothly without pressing Back",
+                             "Top-Right Glowing Tor/VPN Status Badge \u0026 8-Engine Instant Search Switcher: 1-tap glowing TOR/VPN button beside the address bar + bottom search bar \u0026 visual 8-engine picker (Google, ChatGPT, DuckDuckGo, Yandex, Bing, Perplexity, YouTube, Brave)",
+                             "100% Light/Dark Webpage Theme Sync + Visual Theme \u0026 Wallpaper Studio: Light mode browser now keeps webpages in Light mode too; 8 large visual preview theme cards (including Sunset Blaze \u0026 Rose Quartz), 6 homepage gradients \u0026 custom gallery wallpaper picker",
+                             "Zero-Flicker Security Tiers: switching between Light / Moderate / Maximum smoothly animates all 9 switches in-place with zero screen jitter",
+                             "Pro 2-Tab Downloads \u0026 Files Hub + Organized Browsing Settings: Downloads \u0026 Files tabs with 8 file categories, real Phone Storage bar (StatFs), Safe Cache Cleaner, blob download hook, Swipe Forward/Backward, Reopen Tabs on Startup \u0026 Screen Brightness"
                          ]
               }
 }
