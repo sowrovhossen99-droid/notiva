@@ -1,28 +1,24 @@
 {
     "minCode":  0,
-    "size":  17806016,
+    "size":  17810112,
     "apk":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
     "page":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
     "date":  "2026-12-23",
-    "sha256":  "658686e2c79f604f8fc4e9dedfe24c702ad0706bef3f6092a4502e928c015cd6",
-    "versionName":  "4.1",
-    "versionCode":  30,
+    "sha256":  "72e4353cb96a2ee4b037954594aebf7f48b53fd93ead25f3da635b1f3ebf6890",
+    "versionName":  "4.2",
+    "versionCode":  31,
     "notes":  {
                   "bn":  [
-                             "হাই-স্পিড ব্রাউজার ও ফাস্ট Tor ইঞ্জিন অপ্টিমাইজেশন: অ্যাড-ব্লকার ট্র্যাকার কাউন্টার ও হিস্টরি রাইট এখন সম্পূর্ণ ব্যাকগ্রাউন্ডে (জিরো-ল্যাগ), WebView হাই-প্রায়োরিটি ও অফস্ক্রিন প্রি-রাস্টার চালু, স্ট্যাটিক অ্যাসেট ফাস্ট-বাইপাস, আর Tor ইঞ্জিনে OptimisticData + Adaptive CircuitBuildTimeout + ৩টি প্যারালাল এন্ট্রি গার্ড + প্রি-বিল্ট HTTPS সার্কিট যোগ করা হয়েছে যাতে ব্রাউজার ও Tor দুটোই অনেক ফাস্ট চলে",
-                             "ফিউচারিস্টিক Animated Tabs & Incognito Studio: Samsung ও UC ব্রাউজার স্টাইলে ফ্লোটিং ব্লার ক্যাপসুল ডক (Recent Closed Tabs রিস্টোর | গোল গ্লোয়িং + New Tab | Incognito সুইচ), লাইভ প্রিভিউ কার্ড, সোয়াইপ-টু-ক্লোজ, আর Incognito চালু থাকলে বটম বারে শুধু গ্লোয়িং ভায়োলেট Incognito আইকন (মাল্টি-ট্যাবে অ্যানিমেটেড স্ট্যাকড আইকন)",
-                             "৪×৪ গ্রেডিয়েন্ট ফিল্ড অ্যানিমেটেড কমান্ড ডেক + Pro Player শর্টকাট: মেনুর একদম শুরুতেই ১-ট্যাপ Pro Player ON/OFF শর্টকাট (ডিফল্ট ON), প্রতিটি অ্যাক্টিভ ফিচার ভাইব্র্যান্ট গ্রেডিয়েন্ট ফিল্ড আইকন ও স্প্রিং অ্যানিমেশনসহ সাজানো",
-                             "১০০% রিয়েল Desktop Site (PC View) ফিক্সড: Desktop অন করলে Windows Chrome UA + Sec-CH-UA-Mobile হেডার + m. থেকে www. অটো-রিডাইরেক্ট + 1280px PC ভিউপোর্টে আসল কম্পিউটার ভার্সন লোড হবে (ডেস্কটপ মোডে পিঞ্চ-জুম সাপোর্টসহ)",
-                             "ফ্ল্যাগশিপ Wallpaper Studio + Visual Browser Themes + Custom Theme Maker: Fluid Mesh ও আনলিমিটেড অনলাইন HD ওয়ালপেপার, ফুল-স্ক্রিন লাইভ প্রিভিউ, ফিউচারিস্টিক থিম প্রিভিউ, আর নিজস্ব ২-কালার গ্রেডিয়েন্ট থিম তৈরির সুবিধা",
-                             "ইমারসিভ ফুল-ব্লিড হোমপেজ, গ্লাইড-আপ সার্চ অ্যানিমেশন, গোল Tor আইকন ও পুল-টু-রিফ্রেশ: হোমপেজ সার্চ বার অ্যানিমেটেড হয়ে উপরে চলে যাবে, বাম কর্নারে [G ▾] সার্চ ইঞ্জিন সুইচার, সোয়াইপ-টু-রিমুভ রিসেন্ট সাইট, উপর থেকে টেনে রিফ্রেশ (Pull-to-Refresh) ও নতুন অরবিটাল রিফ্রেশ আইকন"
+                             "বাস্তব বইয়ের মতো 60fps কার্ভড পেজ-কার্ল ও পরবর্তী পেজ প্রিভিউ ফিক্স (PDF / DOCX / PPTX): এখন বই মোডে পাতা ওল্টালে আসল বইয়ের কাগজের মতো সুন্দরভাবে বাঁকা হয়ে ভাঁজ হয়ে উল্টাবে (কার্ভড শ্যাডো ও উল্টো দিকের পেপার ইফেক্টসহ), আর পাতা ওল্টানোর সময় নিচে সবসময় আসল পরবর্তী বা পূর্ববর্তী পেজই দেখাবে — আগের মতো একই পেজ রিপিট বা রিপ্লেস ফ্ল্যাশ হবে না",
+                             "জিরো-বাফারিং স্মার্ট PDF ক্যাশ ও ফাস্ট পেজ জাম্প: ৩৬-পেজ ইনস্ট্যান্ট LRU বিটম্যাপ ক্যাশ + ব্যাকগ্রাউন্ড প্রি-ফেচ (cur±2 পেজ আগে থেকেই রেডি থাকে), অপ্টিমাইজড রেন্ডার রেজোলিউশন (২.৫×–৩× ফাস্ট), ক্যান্সেলেবল স্টেল রেন্ডার এবং স্মুথ স্লাইডার জাম্প — স্ক্রলিং বা পেজ জাম্পে আর কোনো বাফারিং, ল্যাগ বা ব্লিঙ্ক হবে না",
+                             "ইমেজের ওপর হ্যান্ডরাইটিং ও রিটেন টেক্সট ১০০% ফিক্সড: নোটের ইমেজ এডিটরে জিরো-ক্যানভাস বাগ ফিক্স করে ডিফল্ট পেন চালু করা হয়েছে যাতে ইমেজের ওপর লেখা সাথে সাথেই ওঠে, আর ইমেজ এডিটরেই সরাসরি নতুন Text (T) টুল যোগ করা হয়েছে (ড্র্যাগ, কালার, সাইজ ও বোল্ডসহ)",
+                             "হ্যান্ডরাইটিং নোটে ছবির ওপর লেখা ও টেক্সট বক্স ইমপ্রুভমেন্ট: ছবিতে পেন দিয়ে সরাসরি লেখার জন্য 'Write' অ্যাকশন ও পেন বাটনে অটো-কমিট, সঠিক লেয়ার অর্ডার (ছবি → হ্যান্ডরাইটিং → টেক্সট বক্স), এবং টেক্সট যোগ করার সময় ফ্লোটিং 'Add here' বার + স্মার্ট প্রস্থ + A-/A+ সাইজ কন্ট্রোল"
                          ],
                   "en":  [
-                             "High-Speed Browser \u0026 Fast Tor Engine Tuning: zero-stall async history \u0026 batched tracker counter, WebView IMPORTANT renderer priority + offscreen pre-raster, O(1) static-asset fast path, and Tor OptimisticData + Adaptive CBT + 3 Entry Guards + pre-built warm HTTPS circuits for dramatically faster browsing",
-                             "Futuristic Animated Tabs \u0026 Incognito Studio: floating frosted-glass capsule dock (Recent Closed Tabs restore | glowing + New Tab orb | Incognito Vault switch), live preview cards with swipe-to-close, glowing Stealth Orb in bottom bar during Incognito (no count) and animated stacked multi-tab icon in normal mode",
-                             "4x4 Gradient-Filled Animated Command Deck + Pro Player Shortcut: 1-tap Pro Player ON/OFF shortcut (default ON) right at the top of the menu, vibrant gradient-filled active squircles, modern duotone icons, and spring animations on tap/toggle",
-                             "100% Real Desktop Site (PC View): modern Windows Chrome UA + Sec-CH-UA-Mobile headers + automatic m. to www. rewrite + 1280px desktop viewport with desktop pinch-zoom",
-                             "Flagship Wallpaper Studio, Visual Browser Themes \u0026 Custom Theme Maker: Fluid Mesh + curated/live HD wallpapers, full-screen live preview, visual theme cards, and custom 2-color gradient theme creator",
-                             "Immersive Full-Bleed Homepage, Glide-Up Search Morph, Compact Circular Tor Orb \u0026 Pull-to-Refresh: seamless morph-to-top search bar with [G] engine picker, swipe-to-remove blurred recent list, dual-arc orbital refresh icon, and pull-down-to-refresh gesture"
+                             "Realistic 60fps Curved Book Page-Curl \u0026 True Next-Page Preview Fix (PDF / DOCX / PPTX): pages now curl and fold smoothly like real paper with curved cast shadow and paper-back sheen, always revealing the REAL next/previous page underneath with zero duplicate-page ghosting or replace flash",
+                             "Zero-Buffering PDF Engine \u0026 Instant Page Jump: 36-page sync LRU canvas cache + automatic background prefetch of adjacent pages, optimized render DPR (2.5x-3x faster), cancellable stale PDF render tasks, and smooth slider scrubbing with zero flicker",
+                             "Image Handwriting \u0026 Written Text 100% Fixed: fixed zero-width canvas bug in Edit Picture so strokes always appear immediately with crisp default Pen, plus brand-new Add Text (T) tool directly on images (draggable, colored, bold, double-tap editable)",
+                             "Handwriting Notes Image \u0026 Text Box Upgrades: proper Picture -> Strokes -> Text layer ordering, instant Write button on selected images + auto-commit on pen tap, reliable floating 'Add here' bar for Text Boxes with smart readable width and A-/A+ font sizing"
                          ]
               }
 }
