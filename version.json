@@ -1,24 +1,26 @@
 {
-  "versionCode": 24,
-  "versionName": "3.5",
-  "minCode": 0,
-  "date": "2026-12-22",
-  "size": 14910079,
-  "sha256": "27644fcd030146c3ba3be1fbc31448808692d91c94486c42e7d828d4db2255e5",
-  "apk": "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
-  "page": "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
-  "notes": {
-    "bn": [
-      "অফিসিয়াল Google Media3 ExoPlayer ইঞ্জিন: পুরনো Android MediaPlayer বাদ দিয়ে আসল Google ExoPlayer (MP4 + WebM + MKV + আধুনিক fMP4/AES-128 HLS .m3u8 + MPEG-DASH .mpd) যুক্ত করা হয়েছে — এখন ৯৯% ওয়েবসাইটের ভিডিও স্মুথলি লোড ও প্লে হবে",
-      "আসল 1080p/720p HD রেজোলিউশন ও মিনিট ডিটেকশন: Pro Player-এ এখন লাইভ Video Quality (Now 1080p — 1080p HD · 6.2 Mbps, 720p HD, 480p, 360p) সিমলেস ট্র্যাক সুইচিং আছে; Sources ও Pro Player পিলে প্রতিটি ভিডিওর রেজোলিউশন ও মিনিট (যেমন 1080p · 14:25) স্পষ্ট দেখাবে",
-      "হোল্ড-টু-প্রিভিউ ফ্লোটিং উইন্ডো ফিক্স: WebView-এর ৫০০ms ডিফল্ট লিংক/ইমেজ মেনু আটকে রেখে এখন ভিডিও বা থাম্বনেইলে চাপ ধরে রাখলেই কর্নারে ExoPlayer-চালিত ১৫-সেকেন্ড ফ্লোটিং মিনি-প্রিভিউ চালু হবে (কোনো অবাঞ্ছিত পপআপ আসবে না)",
-      "স্মার্ট ডাইরেক্ট ভিডিও URL পেস্ট ও ক্লিয়ার এরর পপআপ: Tools-এ ১-ট্যাপ Paste বাটনসহ যেকোনো .mp4/.m3u8 বা ওয়েবপেজ লিংক দিলেই অটো HD ভিডিও স্ক্যান করে Pro Player-এ চলবে; আর কোনো সাইট DRM-ব্লকড হলে স্পষ্ট বাংলা/ইংরেজি পপআপে Retry, MX/VLC ও Back অপশন দেখাবে"
-    ],
-    "en": [
-      "Official Google Media3 ExoPlayer Engine: upgraded both Pro Video Player and Corner Mini-Preview from legacy Android MediaPlayer to Google Media3 ExoPlayer 1.4.1 (MP4, WebM, MKV, modern fMP4 & AES-128 HLS .m3u8, and MPEG-DASH .mpd)",
-      "True 1080p/720p HD Track Switching + Resolution & Duration Display: seamless native ExoPlayer HD quality selector (1080p HD / 720p HD / 480p / 360p with Mbps bitrates) plus exact resolution & duration (e.g. 1080p · 14:25) shown in Sources & Pro Player pill",
-      "Fixed 500ms Long-Press Collision for Corner Mini-Preview: holding on any video or thumbnail now opens the ExoPlayer-powered 15s floating corner mini-preview instead of being hijacked by the browser's default Link/Image popup",
-      "Smart Direct Video URL Paste + Clear Unplayable Popup: added 1-tap Paste button + auto webpage HD video scanner for pasted URLs; truly DRM-protected or blocked streams now show a clear popup with Retry, External Player (MX/VLC) & Back to Browser"
-    ]
-  }
+    "minCode":  0,
+    "size":  14922367,
+    "apk":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
+    "page":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
+    "date":  "2026-12-22",
+    "sha256":  "3a8a9ea682211ef72a517f23d3522070efa6859df23bf4f8d4f86e9078d5effd",
+    "versionName":  "3.6",
+    "versionCode":  25,
+    "notes":  {
+                  "bn":  [
+                             "ক্র্যাশ ফিক্স: HLS/মুভি সাইট, target=_blank পপআপ ও Tor ব্যবহারের সময় অ্যাপ/ব্রাউজার থেকে বের হয়ে যাওয়ার সব কারণ (WebView থ্রেড ও নেটিভ SIGTRAP) ঠিক করা হয়েছে",
+                             "ইউটিউবের মতো লাইভ ১৬:৯ টাইমলাইন প্রিভিউ: টাইমলাইন টানলে সেই সময়ের চলমান ভিডিও দেখা যায় + \u0027Pull up for precise seeking\u0027 (০.২৫x ফাইন সিকিং)",
+                             "মাল্টি-অডিও: Pro Player-এ 🔊 Audio চিপে সব অডিও ভাষা/ট্র্যাক বদলানো যায় + ১৫০%/২০০% ভলিউম বুস্ট; ব্রাউজার Tools-এ ইন-পেজ অডিও সুইচার",
+                             "আরও শক্তিশালী ভিডিও ডিটেকশন (hidden/disguised স্ট্রিম, Content-Type ও magic-byte স্নিফ, আলাদা ভিডিও+অডিও HD মার্জ)",
+                             "Tor এক্সিট কান্ট্রি সিলেক্টর (US, UK, Germany, Netherlands ইত্যাদি) এবং Tor ব্যাকগ্রাউন্ডে ব্যবহারকারী নিজে বন্ধ না করা পর্যন্ত চালু থাকে"
+                         ],
+                  "en":  [
+                             "Crash fixes: HLS/movie sites, target=_blank popups and Tor browsing no longer kick you out (WebView thread + native SIGTRAP root causes fixed)",
+                             "YouTube-style LIVE 16:9 timeline scrub preview with \u0027Pull up for precise seeking\u0027 (0.25x fine seek)",
+                             "Multi-audio: 🔊 Audio chip in Pro Player to switch all audio languages/tracks + 150%/200% volume boost; in-page audio switcher in Browser Tools",
+                             "Stronger video detection (hidden/disguised streams, Content-Type \u0026 magic-byte sniffing, separate video+audio HD merge)",
+                             "Tor exit country selector (US, UK, Germany, Netherlands...) and Tor stays on in background until you turn it off"
+                         ]
+              }
 }
