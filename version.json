@@ -1,24 +1,26 @@
 {
     "minCode":  0,
-    "size":  17810112,
+    "size":  17838784,
     "apk":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest/download/Notiva.apk",
     "page":  "https://github.com/sowrovhossen99-droid/notiva/releases/latest",
     "date":  "2026-12-23",
-    "sha256":  "72e4353cb96a2ee4b037954594aebf7f48b53fd93ead25f3da635b1f3ebf6890",
-    "versionName":  "4.2",
-    "versionCode":  31,
+    "sha256":  "4f43601ce3979d874bac65c1199fd27dd9dbed7da4c020fec48f6b6e1cbbba5d",
+    "versionName":  "4.3",
+    "versionCode":  32,
     "notes":  {
                   "bn":  [
-                             "বাস্তব বইয়ের মতো 60fps কার্ভড পেজ-কার্ল ও পরবর্তী পেজ প্রিভিউ ফিক্স (PDF / DOCX / PPTX): এখন বই মোডে পাতা ওল্টালে আসল বইয়ের কাগজের মতো সুন্দরভাবে বাঁকা হয়ে ভাঁজ হয়ে উল্টাবে (কার্ভড শ্যাডো ও উল্টো দিকের পেপার ইফেক্টসহ), আর পাতা ওল্টানোর সময় নিচে সবসময় আসল পরবর্তী বা পূর্ববর্তী পেজই দেখাবে — আগের মতো একই পেজ রিপিট বা রিপ্লেস ফ্ল্যাশ হবে না",
-                             "জিরো-বাফারিং স্মার্ট PDF ক্যাশ ও ফাস্ট পেজ জাম্প: ৩৬-পেজ ইনস্ট্যান্ট LRU বিটম্যাপ ক্যাশ + ব্যাকগ্রাউন্ড প্রি-ফেচ (cur±2 পেজ আগে থেকেই রেডি থাকে), অপ্টিমাইজড রেন্ডার রেজোলিউশন (২.৫×–৩× ফাস্ট), ক্যান্সেলেবল স্টেল রেন্ডার এবং স্মুথ স্লাইডার জাম্প — স্ক্রলিং বা পেজ জাম্পে আর কোনো বাফারিং, ল্যাগ বা ব্লিঙ্ক হবে না",
-                             "ইমেজের ওপর হ্যান্ডরাইটিং ও রিটেন টেক্সট ১০০% ফিক্সড: নোটের ইমেজ এডিটরে জিরো-ক্যানভাস বাগ ফিক্স করে ডিফল্ট পেন চালু করা হয়েছে যাতে ইমেজের ওপর লেখা সাথে সাথেই ওঠে, আর ইমেজ এডিটরেই সরাসরি নতুন Text (T) টুল যোগ করা হয়েছে (ড্র্যাগ, কালার, সাইজ ও বোল্ডসহ)",
-                             "হ্যান্ডরাইটিং নোটে ছবির ওপর লেখা ও টেক্সট বক্স ইমপ্রুভমেন্ট: ছবিতে পেন দিয়ে সরাসরি লেখার জন্য 'Write' অ্যাকশন ও পেন বাটনে অটো-কমিট, সঠিক লেয়ার অর্ডার (ছবি → হ্যান্ডরাইটিং → টেক্সট বক্স), এবং টেক্সট যোগ করার সময় ফ্লোটিং 'Add here' বার + স্মার্ট প্রস্থ + A-/A+ সাইজ কন্ট্রোল"
+                             "২-কলাম লাইভ সার্চ সাজেশন ও রিসেন্ট সার্চ + ফিক্সড ওয়ালপেপার হোমপেজ: সার্চ বারে ট্যাপ করলে ২-কলাম ফ্রস্টেড গ্রিডে রিসেন্ট সার্চ দেখাবে এবং টাইপ করলেই ইনস্ট্যান্ট লাইভ সাজেশন ও হিস্টরি ম্যাচ আসবে; হোমপেজের ওয়ালপেপার স্ক্রলেও স্থির থাকবে এবং নিচে সর্বোচ্চ ১০টি রিসেন্ট ওয়েবসাইট সোয়াইপ-টু-রিমুভ ও ব্লার ফেডসহ দেখাবে",
+                             "ফিউচারিস্টিক ডাউনলোডস ও ফাইলস হাব + সঠিক ফরম্যাট প্রিজার্ভেশন: APK, MP4, PDF বা যেকোনো ফাইলের আসল এক্সটেনশন অক্ষত থাকবে (.bin করাপশন বন্ধ), APK-এর আসল আইকন/নাম ও ভিডিও-ছবির রিয়েল থাম্বনেইল দেখাবে; ফাইলস ট্যাবে ৮-টাইল গ্রেডিয়েন্ট ক্যাটাগরি গ্রিড, Browser Downloads ও Phone Storage ডুয়াল ভিউ এবং ভিজ্যুয়াল স্টোরেজ ড্যাশবোর্ড যোগ করা হয়েছে",
+                             "১.৩৫ সেকেন্ডের সেলেস্টিয়াল ডে ↔ নাইট অ্যানিমেশন + পার-মোড ব্রাইটনেস কন্ট্রোল: ৬০fps ফুল-স্ক্রিন সূর্য ↔ চন্দ্রগ্রহণ অরোরা ট্রানজিশন, মেনুতে Day/Night আইকনে লং-প্রেস করলে ডে ও নাইট মোডের আলাদা ব্রাইটনেস/ডিমার স্লাইডার, এবং Google/YouTube/DuckDuckGo/Bing-এ রিয়েল ডার্ক-লাইট কুকি সিঙ্ক",
+                             "সার্কেল টু সার্চ স্ক্রিন, গ্যালারি ভিজ্যুয়াল সার্চ ও ভয়েস সার্চ: টপ-বার স্ক্যান মেনু থেকে স্ক্রিনের যেকোনো অংশে গোল দাগ দিয়ে সরাসরি Google Lens রেজাল্ট দেখা, গ্যালারি থেকে ছবি সার্চ, এবং অ্যাক্টিভ সার্চ ইঞ্জিন অনুযায়ী ইমেজ ও ভয়েস সার্চ",
+                             "পার-সাইট সেভড পারমিশন ও Site Permissions & Access ম্যানেজার: যেকোনো সাইট মাইক্রোফোন/ক্যামেরা/লোকেশন পারমিশন চাইলে নোটিফিকেশন শিট আসবে (Remember my choice ডিফল্ট OFF), এবং Browser Settings → Site Permissions & Access থেকে যেকোনো সময় পারমিশন Allow/Block পরিবর্তন বা ডিলিট করা যাবে (NotivaSwitch লেআউট বাগ ১০০% ফিক্সড)"
                          ],
                   "en":  [
-                             "Realistic 60fps Curved Book Page-Curl \u0026 True Next-Page Preview Fix (PDF / DOCX / PPTX): pages now curl and fold smoothly like real paper with curved cast shadow and paper-back sheen, always revealing the REAL next/previous page underneath with zero duplicate-page ghosting or replace flash",
-                             "Zero-Buffering PDF Engine \u0026 Instant Page Jump: 36-page sync LRU canvas cache + automatic background prefetch of adjacent pages, optimized render DPR (2.5x-3x faster), cancellable stale PDF render tasks, and smooth slider scrubbing with zero flicker",
-                             "Image Handwriting \u0026 Written Text 100% Fixed: fixed zero-width canvas bug in Edit Picture so strokes always appear immediately with crisp default Pen, plus brand-new Add Text (T) tool directly on images (draggable, colored, bold, double-tap editable)",
-                             "Handwriting Notes Image \u0026 Text Box Upgrades: proper Picture -> Strokes -> Text layer ordering, instant Write button on selected images + auto-commit on pen tap, reliable floating 'Add here' bar for Text Boxes with smart readable width and A-/A+ font sizing"
+                             "2-Column Live Search Suggestions & Recent Searches + Stationary Wallpaper Homepage: empty search bar shows a compact 2-column frosted grid of recent searches and switches immediately to live autocomplete + local history matches while typing; homepage wallpaper stays locked while scrolling with up to 10 swipe-to-remove recent sites",
+                             "Futuristic Downloads & Files Hub + Exact Format Preservation: preserves exact original file extensions (.apk, .mp4, .pdf, etc. without .bin corruption), renders real APK app icons/names and video/photo thumbnails, plus redesigned 8-tile gradient category grid, dual Browser Downloads / Phone Storage view, and visual storage dashboard",
+                             "1.35s Celestial Day <-> Night Transition + Per-Mode Brightness Control: 60fps full-screen aurora wave + morphing Sun <-> Eclipse Moon animation, long-press Day/Night tile for separate saved Dark & Light brightness/dimmer sliders, and native search engine Dark/Light cookie sync",
+                             "Circle to Search Screen + Gallery Visual & Voice Search: top-bar Scan menu adds glowing rainbow lasso Circle-to-Search uploading directly to Google Lens, Gallery photo visual search, and engine-aware Image & Voice search",
+                             "Per-Site Saved Permissions & Site Permissions Manager: always prompts on unknown sites with Remember my choice defaulting to OFF, plus a dedicated Site Permissions & Access manager in Browser Settings to view, toggle, or clear rules (fixed NotivaSwitch full-screen layout bug)"
                          ]
               }
 }
